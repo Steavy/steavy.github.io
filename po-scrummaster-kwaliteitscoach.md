@@ -4,7 +4,7 @@ title: Kwaliteitscoach, Product Owner & Scrum Master — Detacheringsoverzicht
 ---
 # Kwaliteitscoach, Product Owner & Scrum Master - Detacheringsoverzicht
 
-*Bijgewerkt: 29 November 2026*
+*Bijgewerkt: 30 November 2026*
 
 ---
 
@@ -23,7 +23,7 @@ title: Kwaliteitscoach, Product Owner & Scrum Master — Detacheringsoverzicht
 
 ## 1. KWALITEIT & TEST ROLLEN (INCL. TEST LEAD)
 
-*Gezocht op 29-11-2026 op alle 5 portalen: "test-lead", "test lead", "lead test engineer", "testmanager", "testconsultant", "testcoördinator", "testcoordinator", "kwaliteitscoach", "quality coach", "quality lead", "quality manager", "requirements engineer", "implementatie specialist", "test engineer", "product owner", "scrum master". **Scan 29-11 (alle portalen live gecheckt, Harvey Nash via playwright 3 pagina's, Circle8 via Exa-index+webfetch, Need Staffing via Exa+webfetch, Hero.eu via Exa+webfetch+lijst 45, Vertage via Auth0+API ~147):** **nieuw (11 kwaliteit/test)** **1.57** Sr. Testengineer SRQ209776 (Need Staffing 16029, IGJ Utrecht, deadline 30-11, ❌ ZZP), **1.58** Test Engineer JOS 25829564 (Need Staffing 16046, Amersfoort, deadline 2-12), **1.59** Test Engineer (Vertage 396926, Stedin Netbeheer, deadline 2-12), **1.60** Test Engineer JOS (Vertage 396847, Defensie, deadline 2-12), **1.61** Testautomatiseerder ReadyAPI/Playwright (Vertage 396994, deadline 3-12), **1.62** Senior Test Automation Engineer (Vertage 396576, Belastingdienst, deadline 30-11), **1.63** Medior Tester (Circle8 VNR-86770, OM EMMA Utrecht, deadline 27-11), **1.64** Senior Scrum Master (Circle8 VNR-86831, IND Den Haag, deadline 2-12), **1.65** Release Train Engineer (Circle8 VNR-86791, RvIG Den Haag, deadline 2-12), **1.66** Meewerkend scrummaster/development engineer (Vertage 396596, Sogeti/Justid Leeuwarden, deadline 30-11), **1.67** Senior Full Stack Developer & SCRUM Master (Need Staffing 16033, CIBG Den Haag, deadline 1-12). **Vervallen/verlopen (6+)** **3.55** Scrummaster (Vertage 396627, deadline **25-11 verstreken**), **1.46/1.47** Agile Analist CJIB (Circle8 VNR-86367/Need Staffing 16009, deadline **25-11 verstreken**), **1.52** Senior Tosca Testconsultant (Need Staffing 15998, deadline **25-11 verstreken**), **1.36** Adviseur testautomatisering (Circle8 VNR-86545, deadline **25-11 verstreken**), **VNR-86500** Agile Analist (Circle8, deadline **23-11 verstreken**).
+*Gezocht op 30-11-2026 op alle 5 portalen: "test-lead", "test lead", "lead test engineer", "testmanager", "testconsultant", "testcoördinator", "testcoordinator", "kwaliteitscoach", "quality coach", "quality lead", "quality manager", "requirements engineer", "implementatie specialist", "test engineer", "product owner", "scrum master". **Scan 30-11 (alle portalen live gecheckt, Harvey Nash via playwright 3 pagina's, Circle8 via Exa-index+webfetch, Need Staffing via Exa+webfetch, Hero.eu via Exa+webfetch+lijst 45, Vertage via Auth0+API ~147):** **nieuw (1 kwaliteit/test)** **1.68** Product Owner (Circle8 VNR-86792, IVO Rechtspraak Utrecht, deadline 30-11). **Vervallen/verlopen (7)** **1.32** Testmanager (Vertage 396502, VWS, deadline **26-11 verstreken**), **2.49** Product Owner C (Vertage 396748, Alliander, deadline **26-11 verstreken**), **1.49** Test Lead Engineer (Harvey Nash 299921, Enexis, deadline **27-11 verstreken**), **1.50** Senior Testengineer Mendix (Circle8 VNR-86716, IGJ, deadline **27-11 verstreken**), **1.54** Test Engineer (Need Staffing 16025, CJIB, deadline **27-11 verstreken**), **1.63** Medior Tester (Circle8 VNR-86770, OM EMMA, deadline **27-11 verstreken**), **2.54** Product Owner Salesforce (Hero, Amsterdam, deadline **27-11 verstreken**).
 ---
 
 ### 1.12 Test Manager DAF
@@ -342,7 +342,7 @@ title: Kwaliteitscoach, Product Owner & Scrum Master — Detacheringsoverzicht
 | **Duur** | 12 maanden |
 | **Tarief** | Schaal 11 |
 | **ZZP** | Onbekend |
-| **Deadline** | **30-11-2026** — ⚠️ **morgen** |
+| **Deadline** | **30-11-2026** — ⚠️ **vandaag** |
 | **Via** | Circle8 **VNR-86663** |
 
 ### Kern
@@ -386,7 +386,7 @@ title: Kwaliteitscoach, Product Owner & Scrum Master — Detacheringsoverzicht
 | **Duur** | 12 maanden + optie verlenging |
 | **Tarief** | €95-100/u |
 | **ZZP** | Onbekend |
-| **Deadline** | **01-12-2026 16:00** — ⚠️ **nog 2 dagen** |
+| **Deadline** | **01-12-2026 16:00** — ⚠️ **morgen** |
 | **Via** | Need Staffing **16013** (ref `2026-GV-0569`) |
 
 ### Kern
@@ -625,7 +625,7 @@ title: Kwaliteitscoach, Product Owner & Scrum Master — Detacheringsoverzicht
 | **Duur** | 12 maanden (met optie tot verlenging) |
 | **Tarief** | Schaal 12 |
 | **ZZP** | Onbekend |
-| **Deadline** | **30-11-2026** — ⚠️ **morgen** |
+| **Deadline** | **30-11-2026** — ⚠️ **vandaag** |
 | **Via** | Circle8 **VNR-86666** |
 
 ### Kern
@@ -713,7 +713,7 @@ title: Kwaliteitscoach, Product Owner & Scrum Master — Detacheringsoverzicht
 | **Duur** | 12 maanden |
 | **Tarief** | Marktconform |
 | **ZZP** | 🟢 **Ja — `FREELANCERS_EMPLOYEES`** |
-| **Deadline** | **30-11-2026 15:32** — ⚠️ **morgen** |
+| **Deadline** | **30-11-2026 15:32** — ⚠️ **vandaag** |
 | **Via** | Vertage **393681** (ref `HFAIR000081`) |
 
 ### Kern
@@ -735,7 +735,7 @@ title: Kwaliteitscoach, Product Owner & Scrum Master — Detacheringsoverzicht
 | **Duur** | 12 maanden |
 | **Tarief** | Marktconform |
 | **ZZP** | 🟢 **Ja — `FREELANCERS_EMPLOYEES`** |
-| **Deadline** | **30-11-2026 12:57** — ⚠️ **morgen** |
+| **Deadline** | **30-11-2026 12:57** — ⚠️ **vandaag** |
 | **Via** | Vertage **396768** (ref `HFCIB000028`) |
 
 ### Kern
@@ -757,7 +757,7 @@ title: Kwaliteitscoach, Product Owner & Scrum Master — Detacheringsoverzicht
 | **Duur** | 12 maanden (met optie tot verlenging) |
 | **Tarief** | €100-105/u |
 | **ZZP** | ❌ **Nee** — enkel deta-vast |
-| **Deadline** | **30-11-2026 10:00** — ⚠️ **nog 1 dag** — ⚠️ **morgen** |
+| **Deadline** | **30-11-2026 10:00** — ⚠️ **nog 1 dag** — ⚠️ **vandaag** |
 | **Via** | Need Staffing **16029** (ref `SRQ209776`) |
 
 ### Kern
@@ -780,7 +780,7 @@ title: Kwaliteitscoach, Product Owner & Scrum Master — Detacheringsoverzicht
 | **Duur** | 12 maanden |
 | **Tarief** | €70-80/u |
 | **ZZP** | Onbekend |
-| **Deadline** | **02-12-2026 20:30** — ⚠️ **nog 3 dagen** |
+| **Deadline** | **02-12-2026 20:30** — ⚠️ **nog 2 dagen** |
 | **Via** | Need Staffing **16046** (ref `JOS 25829564`) |
 
 ### Kern
@@ -802,7 +802,7 @@ title: Kwaliteitscoach, Product Owner & Scrum Master — Detacheringsoverzicht
 | **Duur** | N.v.t. |
 | **Tarief** | Marktconform |
 | **ZZP** | Onbekend |
-| **Deadline** | **02-12-2026 08:00** — ⚠️ **nog 3 dagen** |
+| **Deadline** | **02-12-2026 08:00** — ⚠️ **nog 2 dagen** |
 | **Via** | Vertage **396926** |
 
 ### Kern
@@ -823,7 +823,7 @@ title: Kwaliteitscoach, Product Owner & Scrum Master — Detacheringsoverzicht
 | **Duur** | N.v.t. |
 | **Tarief** | Marktconform |
 | **ZZP** | Onbekend |
-| **Deadline** | **02-12-2026 09:00** — ⚠️ **nog 3 dagen** |
+| **Deadline** | **02-12-2026 09:00** — ⚠️ **nog 2 dagen** |
 | **Via** | Vertage **396847** |
 
 ### Kern
@@ -844,7 +844,7 @@ title: Kwaliteitscoach, Product Owner & Scrum Master — Detacheringsoverzicht
 | **Duur** | N.v.t. |
 | **Tarief** | Marktconform |
 | **ZZP** | Onbekend |
-| **Deadline** | **03-12-2026 11:00** — ⚠️ **nog 4 dagen** |
+| **Deadline** | **03-12-2026 11:00** — ⚠️ **nog 3 dagen** |
 | **Via** | Vertage **396994** |
 
 ### Kern
@@ -865,7 +865,7 @@ title: Kwaliteitscoach, Product Owner & Scrum Master — Detacheringsoverzicht
 | **Duur** | N.v.t. |
 | **Tarief** | Marktconform |
 | **ZZP** | Onbekend |
-| **Deadline** | **30-11-2026 20:00** — ⚠️ **morgen** |
+| **Deadline** | **30-11-2026 20:00** — ⚠️ **vandaag** |
 | **Via** | Vertage **396576** |
 
 ### Kern
@@ -908,7 +908,7 @@ title: Kwaliteitscoach, Product Owner & Scrum Master — Detacheringsoverzicht
 | **Duur** | 10 maanden |
 | **Tarief** | Schaal 12 (max €105/u) |
 | **ZZP** | Onbekend |
-| **Deadline** | **02-12-2026 16:00** — ⚠️ **nog 3 dagen** |
+| **Deadline** | **02-12-2026 16:00** — ⚠️ **nog 2 dagen** |
 | **Via** | Circle8 **VNR-86831** |
 
 ### Kern
@@ -930,7 +930,7 @@ title: Kwaliteitscoach, Product Owner & Scrum Master — Detacheringsoverzicht
 | **Duur** | 12 maanden |
 | **Tarief** | N.v.t. |
 | **ZZP** | Onbekend |
-| **Deadline** | **02-12-2026 16:00** — ⚠️ **nog 3 dagen** |
+| **Deadline** | **02-12-2026 16:00** — ⚠️ **nog 2 dagen** |
 | **Via** | Circle8 **VNR-86791** |
 
 ### Kern
@@ -952,7 +952,7 @@ title: Kwaliteitscoach, Product Owner & Scrum Master — Detacheringsoverzicht
 | **Duur** | N.v.t. |
 | **Tarief** | Marktconform |
 | **ZZP** | Onbekend |
-| **Deadline** | **30-11-2026 08:00** — ⚠️ **morgen** |
+| **Deadline** | **30-11-2026 08:00** — ⚠️ **verstreken** |
 | **Via** | Vertage **396596** |
 
 ### Kern
@@ -973,7 +973,7 @@ title: Kwaliteitscoach, Product Owner & Scrum Master — Detacheringsoverzicht
 | **Duur** | 12 maanden (met optie tot verlenging) |
 | **Tarief** | €110-115/u max |
 | **ZZP** | Onbekend |
-| **Deadline** | **01-12-2026 10:00** — ⚠️ **nog 2 dagen** |
+| **Deadline** | **01-12-2026 10:00** — ⚠️ **morgen** |
 | **Via** | Need Staffing **16033** (ref `SRQ206770`) |
 
 ### Kern
@@ -981,6 +981,28 @@ title: Kwaliteitscoach, Product Owner & Scrum Master — Detacheringsoverzicht
 - 36u, Den Haag, hybride, €110-115, 12m + optie
 - Eisen: WO niveau, 5+ jaar .NET backend, 3+ jaar Scrum Master, Git trunk-based development
 - Contact: https://needstaffing.nl/Opdrachten/16033
+
+---
+
+### 1.68 Product Owner (Circle8) 🆕
+
+| Item | Details |
+|------|---------|
+| **Organisatie** | IVO Rechtspraak |
+| **Locatie** | Utrecht, hybride |
+| **Uren** | 36 uur per week |
+| **Start** | 01-12-2026 |
+| **Duur** | 12 maanden |
+| **Tarief** | Schaal 12 |
+| **ZZP** | Onbekend |
+| **Deadline** | **30-11-2026** — ⚠️ **vandaag** |
+| **Via** | Circle8 **VNR-86792** |
+
+### Kern
+- **Product Owner** IVO Rechtspraak: digitale toegang rechtspraak, DevOps teams, cloud-native microservices (Angular/.NET Core)
+- 36u, Utrecht, hybride, schaal 12, 12m
+- Eisen: 5 jaar PO ervaring, PSPO I & II, stakeholdermanagement, OKR's, User Story Mapping
+- Contact: https://www.circle8.nl/opdracht/product-owner_VNR-86792
 
 ---
 
@@ -1012,7 +1034,7 @@ title: Kwaliteitscoach, Product Owner & Scrum Master — Detacheringsoverzicht
 
 ## 2. PRODUCT OWNER ROLLEN
 
-*Scan 25-11: **nieuw (2)** → **2.49** Product Owner C (Vertage 396748, Alliander Arnhem, deadline 26-11), **2.50** Product Owner (Hero bd8905ec, Den Haag, geen deadline). **Vervallen/verlopen (4)** → **2.46** Product Owner RvdR (Vertage 396425, deadline **23-11 verstreken**), **2.47** Product Owner (Vertage 396443, deadline **24-11 verstreken**), **2.48** Product Owner (Circle8 VNR-86589, deadline **24-11 verstreken**), **2.41** PO RvIHH Digidoc Online (Hero, **Filled**). **Live na deze scan (2 PO):** 2.39, 2.49, 2.50.*
+*Scan 30-11: **nieuw (1)** → **2.56** Product Owner (Circle8 VNR-86792, IVO Rechtspraak Utrecht, deadline 30-11). **Vervallen/verlopen (5)** → **2.49** Product Owner C (Vertage 396748, deadline **26-11 verstreken**), **2.54** Product Owner Salesforce (Hero, deadline **27-11 verstreken**), **2.46** Product Owner RvdR (Vertage 396425, deadline **23-11 verstreken**), **2.47** Product Owner (Vertage 396443, deadline **24-11 verstreken**), **2.48** Product Owner (Circle8 VNR-86589, deadline **24-11 verstreken**). **Live na deze scan (4 PO):** 2.39, 2.50, 2.51, 2.52, 2.53, 2.56.*
 
 ---
 
@@ -1185,7 +1207,7 @@ title: Kwaliteitscoach, Product Owner & Scrum Master — Detacheringsoverzicht
 | **Duur** | N.v.t. |
 | **Tarief** | Marktconform |
 | **ZZP** | Onbekend |
-| **Deadline** | **30-11-2026 11:00** — ⚠️ **morgen** |
+| **Deadline** | **30-11-2026 11:00** — ⚠️ **vandaag** |
 | **Via** | Vertage **396811** |
 
 ### Kern
@@ -1206,7 +1228,7 @@ title: Kwaliteitscoach, Product Owner & Scrum Master — Detacheringsoverzicht
 | **Duur** | N.v.t. |
 | **Tarief** | Marktconform |
 | **ZZP** | Onbekend |
-| **Deadline** | **01-12-2026 08:00** — ⚠️ **nog 2 dagen** |
+| **Deadline** | **01-12-2026 08:00** — ⚠️ **morgen** |
 | **Via** | Vertage **396943** |
 
 ### Kern
@@ -1227,7 +1249,7 @@ title: Kwaliteitscoach, Product Owner & Scrum Master — Detacheringsoverzicht
 | **Duur** | N.v.t. |
 | **Tarief** | Marktconform |
 | **ZZP** | Onbekend |
-| **Deadline** | **02-12-2026 08:00** — ⚠️ **nog 3 dagen** |
+| **Deadline** | **02-12-2026 08:00** — ⚠️ **nog 2 dagen** |
 | **Via** | Vertage **396946** |
 
 ### Kern
@@ -1276,6 +1298,28 @@ title: Kwaliteitscoach, Product Owner & Scrum Master — Detacheringsoverzicht
 - **Product Owner** in Den Haag
 - 36u, Den Haag, hybride in overleg
 - Contact: https://hero.eu/interim-opdrachten (lijst 25-11)
+
+---
+
+### 2.56 Product Owner (Circle8) 🆕
+
+| Item | Details |
+|------|---------|
+| **Organisatie** | IVO Rechtspraak |
+| **Locatie** | Utrecht, hybride |
+| **Uren** | 36 uur per week |
+| **Start** | 01-12-2026 |
+| **Duur** | 12 maanden |
+| **Tarief** | Schaal 12 |
+| **ZZP** | Onbekend |
+| **Deadline** | **30-11-2026** — ⚠️ **vandaag** |
+| **Via** | Circle8 **VNR-86792** |
+
+### Kern
+- **Product Owner** IVO Rechtspraak: digitale toegang rechtspraak, DevOps teams, cloud-native microservices (Angular/.NET Core)
+- 36u, Utrecht, hybride, schaal 12, 12m
+- Eisen: 5 jaar PO ervaring, PSPO I & II, stakeholdermanagement, OKR's, User Story Mapping
+- Contact: https://www.circle8.nl/opdracht/product-owner_VNR-86792
 
 ---
 
@@ -1617,7 +1661,7 @@ title: Kwaliteitscoach, Product Owner & Scrum Master — Detacheringsoverzicht
 | **Duur** | 12 maanden (tot 14-01-2028) |
 | **Tarief** | Marktconform |
 | **ZZP** | 🟢 **Ja — `FREELANCERS_EMPLOYEES`** |
-| **Deadline** | **30-11-2026** — ⚠️ **morgen** |
+| **Deadline** | **30-11-2026** — ⚠️ **vandaag** |
 | **Via** | Vertage **396550** (ref `HFJUI000124`) |
 
 ### Kern
@@ -1705,7 +1749,7 @@ title: Kwaliteitscoach, Product Owner & Scrum Master — Detacheringsoverzicht
 | **Duur** | 12 maanden |
 | **Tarief** | Marktconform |
 | **ZZP** | 🟢 **Ja — `FREELANCERS_EMPLOYEES`** |
-| **Deadline** | **30-11-2026 12:57** — ⚠️ **morgen** |
+| **Deadline** | **30-11-2026 12:57** — ⚠️ **vandaag** |
 | **Via** | Vertage **396768** (ref `HFCIB000028`) |
 
 ### Kern
@@ -1727,7 +1771,7 @@ title: Kwaliteitscoach, Product Owner & Scrum Master — Detacheringsoverzicht
 | **Duur** | 10 maanden |
 | **Tarief** | Schaal 12 (max €105/u) |
 | **ZZP** | Onbekend |
-| **Deadline** | **02-12-2026 16:00** — ⚠️ **nog 3 dagen** |
+| **Deadline** | **02-12-2026 16:00** — ⚠️ **nog 2 dagen** |
 | **Via** | Circle8 **VNR-86831** |
 
 ### Kern
@@ -1749,7 +1793,7 @@ title: Kwaliteitscoach, Product Owner & Scrum Master — Detacheringsoverzicht
 | **Duur** | 12 maanden |
 | **Tarief** | N.v.t. |
 | **ZZP** | Onbekend |
-| **Deadline** | **02-12-2026 16:00** — ⚠️ **nog 3 dagen** |
+| **Deadline** | **02-12-2026 16:00** — ⚠️ **nog 2 dagen** |
 | **Via** | Circle8 **VNR-86791** |
 
 ### Kern
@@ -1771,7 +1815,7 @@ title: Kwaliteitscoach, Product Owner & Scrum Master — Detacheringsoverzicht
 | **Duur** | N.v.t. |
 | **Tarief** | Marktconform |
 | **ZZP** | Onbekend |
-| **Deadline** | **30-11-2026 08:00** — ⚠️ **morgen** |
+| **Deadline** | **30-11-2026 08:00** — ⚠️ **verstreken** |
 | **Via** | Vertage **396596** |
 
 ### Kern
@@ -1792,7 +1836,7 @@ title: Kwaliteitscoach, Product Owner & Scrum Master — Detacheringsoverzicht
 | **Duur** | 12 maanden (met optie tot verlenging) |
 | **Tarief** | €110-115/u max |
 | **ZZP** | Onbekend |
-| **Deadline** | **01-12-2026 10:00** — ⚠️ **nog 2 dagen** |
+| **Deadline** | **01-12-2026 10:00** — ⚠️ **morgen** |
 | **Via** | Need Staffing **16033** (ref `SRQ206770`) |
 
 ### Kern
@@ -1814,7 +1858,7 @@ title: Kwaliteitscoach, Product Owner & Scrum Master — Detacheringsoverzicht
 | **Duur** | N.v.t. |
 | **Tarief** | Marktconform |
 | **ZZP** | Onbekend |
-| **Deadline** | **02-12-2026 11:00** — ⚠️ **nog 3 dagen** |
+| **Deadline** | **02-12-2026 11:00** — ⚠️ **nog 2 dagen** |
 | **Via** | Vertage **396916** |
 
 ### Kern
@@ -1835,7 +1879,7 @@ title: Kwaliteitscoach, Product Owner & Scrum Master — Detacheringsoverzicht
 | **Duur** | N.v.t. |
 | **Tarief** | Marktconform |
 | **ZZP** | Onbekend |
-| **Deadline** | **02-12-2026 16:00** — ⚠️ **nog 3 dagen** |
+| **Deadline** | **02-12-2026 16:00** — ⚠️ **nog 2 dagen** |
 | **Via** | Vertage **396935** |
 
 ### Kern
@@ -1874,35 +1918,38 @@ title: Kwaliteitscoach, Product Owner & Scrum Master — Detacheringsoverzicht
 
 ## 5. URGENTIE & DEADLINES
 
-*Stand 25-11-2026 (09:00 UTC). Alleen nog live rollen; gesloten/vervallen rollen staan in sectie 8.
-Sorteer op deadline — **vandaag 6 rollen (25-11)**, **26-11 2 rollen**, **27-11 3 rollen**, **30-11 5 rollen**, **01-12 1 rol**, en rollen zonder deadline.*
+*Stand 30-11-2026 (09:00 UTC). Alleen nog live rollen; gesloten/vervallen rollen staan in sectie 8.
+Sorteer op deadline — **vandaag 7 rollen (30-11)**, **01-12 3 rollen**, **02-12 8 rollen**, **03-12 1 rol**, en rollen zonder deadline.*
 
 | Functie | Organisatie | Portal | Deadline | Kans | Notitie |
 |---------|-------------|--------|----------|------|---------|
-| **1.34 Tester/Testcoördinator** | CIBG | Vertage (396411) | **25-11-2026 09:28** 🔴 **VANDAAG** | 🟢 hoog | 36u; Den Haag hybride; 12m; 🟢 ZZP |
-| **1.36 Adviseur testautomatisering** | OM EMMA | Circle8 (VNR-86545) | **25-11-2026** 🔴 **VANDAAG** | 🟢 hoog | Schaal 12; 36u; Utrecht; 12m |
-| **1.46 Agile Analist** 🆕 | CJIB | Circle8 (VNR-86367) | **25-11-2026** 🔴 **VANDAAG** | 🟢 hoog | Schaal 11; 36u; Leeuwarden/Utrecht; ZZP/deta |
-| **1.47 Agile Analist** 🆕 | CJIB | Need Staffing (16009) | **25-11-2026 16:00** 🔴 **VANDAAG** | 🟢 hoog | €90-95; 36u; Leeuwarden hybride; 12m+2x verlenging |
-| **1.52 Senior Tosca Testconsultant** 🆕 | FDC/SZW | Need Staffing (15998) | **25-11-2026 10:00** 🔴 **VANDAAG** | 🟢 hoog | €95; 36u; Den Haag/thuis; 6m |
-| **3.55 Scrummaster** 🆕 | EZK DICTU | Vertage (396627) | **25-11-2026 20:00** 🔴 **VANDAAG** | 🟢 hoog | 36u; Assen; 🟢 ZZP |
-| **1.32 Testmanager** | VWS | Vertage (396502) | **26-11-2026 07:59** ⚠️ **nog 1 dag** | 🟢 hoog | 36u; Den Haag hybride; 12m; 🟢 ZZP |
-| **2.49 Product Owner C** 🆕 | Alliander | Vertage (396748) | **26-11-2026 09:00** ⚠️ **nog 1 dag** | 🟢 hoog | 38u; Arnhem; 12m; 🟢 ZZP |
-| **1.49 Test Lead Engineer** 🆕 | Enexis | Harvey Nash (299921) | **27-11-2026 11:00** ⚠️ **nog 2 dagen** | 🟢 hoog | Schaal 15; 36-40u; Den Bosch; ❌ ZZP |
-| **1.50 Senior Testengineer Mendix** 🆕 | IGJ | Circle8 (VNR-86716) | **27-11-2026** ⚠️ **nog 2 dagen** | 🟢 hoog | Schaal 11; 36u; Utrecht; 12m |
-| **1.54 Test Engineer** 🆕 | CJIB | Need Staffing (16025) | **27-11-2026 16:00** ⚠️ **nog 2 dagen** | 🟢 hoog | €90-95; 36u; Leeuwarden hybride; 12m+2x; ❌ ZZP |
-| **3.52 Meewerkend scrummaster/development engineer** | CJIB | Vertage (396550) | **30-11-2026** ⚠️ **nog 5 dagen** | 🟢 hoog | 36u; Leeuwarden hybride; 12m; 🟢 ZZP |
-| **1.38 Senior Test Engineer 3FTE** 🆕 | CJIB | Circle8 (VNR-86663) | **30-11-2026** ⚠️ **nog 5 dagen** | 🟢 hoog | Schaal 11; 36u; Leeuwarden hybride; 12m |
-| **1.51 Senior Test Automation Engineer** 🆕 | Belastingdienst | Circle8 (VNR-86666) | **30-11-2026** ⚠️ **nog 5 dagen** | 🟢 hoog | Schaal 12; 36u; Apeldoorn hybride; 12m |
-| **3.56 Scrummaster** 🆕 | CIBG | Vertage (396768) | **30-11-2026 12:57** ⚠️ **nog 5 dagen** | 🟢 hoog | 36u; Den Haag hybride; 12m; 🟢 ZZP |
-| **1.55 Quality Control - QA Engineer** 🆕 | Airbus | Vertage (393681) | **30-11-2026 15:32** ⚠️ **nog 5 dagen** | 🟢 hoog | 40u; Leiden; 12m; 🟢 ZZP |
-| **1.40 Senior Test Automation Engineer** 🆕 | Belastingdienst | Need Staffing (16013) | **01-12-2026 16:00** ⚠️ **nog 6 dagen** | 🟢 hoog | €95-100; 36u; Apeldoorn hybride; 12m |
+| **1.38 Senior Test Engineer 3FTE** 🆕 | CJIB | Circle8 (VNR-86663) | **30-11-2026** 🔴 **VANDAAG** | 🟢 hoog | Schaal 11; 36u; Leeuwarden hybride; 12m |
+| **1.51 Senior Test Automation Engineer** 🆕 | Belastingdienst | Circle8 (VNR-86666) | **30-11-2026** 🔴 **VANDAAG** | 🟢 hoog | Schaal 12; 36u; Apeldoorn hybride; 12m |
+| **1.55 Quality Control - QA Engineer** 🆕 | Airbus | Vertage (393681) | **30-11-2026 15:32** 🔴 **VANDAAG** | 🟢 hoog | 40u; Leiden; 12m; 🟢 ZZP |
+| **1.56/3.56 Senior Full Stack Developer+Scrummaster** 🆕 | CIBG | Vertage (396768) | **30-11-2026 12:57** 🔴 **VANDAAG** | 🟢 hoog | 36u; Den Haag hybride; 12m; 🟢 ZZP |
+| **1.57 Sr Testengineer SRQ209776** 🆕 | IGJ | Need Staffing (16029) | **30-11-2026 10:00** 🔴 **VANDAAG** | 🟢 hoog | €100-105; 36u; Utrecht hybride; 12m; ❌ ZZP |
+| **1.59 Meewerkend scrummaster/development engineer** 🆕 | Justid | Vertage (396596) | **30-11-2026 08:00** 🔴 **VANDAAG** | 🟢 hoog | 36u; Leeuwarden hybride; 🟢 ZZP onbekend |
+| **2.51 Product Owner Rechtspraak** 🆕 | Sogeti/Rechtspraak | Vertage (396811) | **30-11-2026 11:00** 🔴 **VANDAAG** | 🟢 hoog | 36u; Utrecht; ZZP onbekend |
+| **1.40 Senior Test Automation Engineer** 🆕 | Belastingdienst | Need Staffing (16013) | **01-12-2026 16:00** ⚠️ **nog 1 dag** | 🟢 hoog | €95-100; 36u; Apeldoorn hybride; 12m |
+| **1.67 Senior Full Stack Developer & SCRUM Master** 🆕 | CIBG | Need Staffing (16033) | **01-12-2026 10:00** ⚠️ **nog 1 dag** | 🟢 hoog | €110-115; 36u; Den Haag hybride; 12m; WO niveau |
+| **2.52 Product Owner Finance - Rechtspraak** 🆕 | Sogeti/Rechtspraak | Vertage (396943) | **01-12-2026 08:00** ⚠️ **nog 1 dag** | 🟢 hoog | 36u; Utrecht; ZZP onbekend |
+| **1.58 Test Engineer JOS** 🆕 | Defensie | Need Staffing (16046) | **02-12-2026 20:30** ⚠️ **nog 2 dagen** | 🟢 hoog | €70-80; 32u; Amersfoort hybride; 12m |
+| **1.59 Test Engineer** 🆕 | Stedin Netbeheer | Vertage (396926) | **02-12-2026 08:00** ⚠️ **nog 2 dagen** | 🟢 hoog | 36u; ZZP onbekend |
+| **1.60 Test Engineer JOS** 🆕 | Defensie | Vertage (396847) | **02-12-2026 09:00** ⚠️ **nog 2 dagen** | 🟢 hoog | 36u; ZZP onbekend |
+| **1.61 Testautomatiseerder ReadyAPI/Playwright** 🆕 | Vertage | Vertage (396994) | **03-12-2026 11:00** ⚠️ **nog 3 dagen** | 🟢 hoog | 36u; ZZP onbekend |
+| **1.64/3.57 Senior Scrum Master** 🆕 | IND | Circle8 (VNR-86831) | **02-12-2026 16:00** ⚠️ **nog 2 dagen** | 🟢 hoog | Schaal 12; 36u; Den Haag; 10m |
+| **1.65/3.58 Release Train Engineer** 🆕 | RvIG | Circle8 (VNR-86791) | **02-12-2026 16:00** ⚠️ **nog 2 dagen** | 🟢 hoog | 36u; Den Haag; 12m; SAFe gecertificeerd |
+| **3.61 Scrum Master Enablement** 🆕 | Defensie | Vertage (396916) | **02-12-2026 11:00** ⚠️ **nog 2 dagen** | 🟢 hoog | 38u; Utrecht |
+| **3.62 Senior Scrum Master** 🆕 | IND | Vertage (396935) | **02-12-2026 16:00** ⚠️ **nog 2 dagen** | 🟢 hoog | 36u; Den Haag |
+| **1.68 Product Owner** 🆕 | IVO Rechtspraak | Circle8 (VNR-86792) | **30-11-2026** 🔴 **VANDAAG** | 🟢 hoog | Schaal 12; 36u; Utrecht hybride; 12m |
 | **1.53 IT Quality Manager** 🆕 | RvIG | Hero (`kwaliteitsmanager-it-f356f93d`) | geen deadline | 🟢 hoog | 36u; Den Haag hybride |
 | **2.39 PO Harmonisation Agile Way of Working** | RVO | Hero (`product-owner-harmonisering-agile-werkwijze-8b761f52`) | geen deadline (extend only) | 🟡 med | 18u; Den Haag hybride; alleen voor extend kandidaat |
 | **2.50 Product Owner** 🆕 | (anoniem) | Hero (`product-owner-bd8905ec`) | geen deadline | 🟢 hoog | 36u; Den Haag hybride in overleg |
+| **2.53 Product Owner Finance** 🆕 | Rechtspraak | Vertage (396946) | **02-12-2026 08:00** ⚠️ **nog 2 dagen** | 🟢 hoog | 36u; Utrecht |
 
-*Van de **19 levende rollen** sluit er **6 vandaag (25-11)**, **2 op 26-11**, **3 op 27-11**, **5 op 30-11**, **1 op 01-12**, en **2 zonder deadline**.
-De **testlaag** is **1.29, 1.32, 1.34, 1.36, 1.38, 1.40, 1.46, 1.47, 1.49, 1.50, 1.51, 1.52, 1.53, 1.54, 1.55**; **PO-laag** **2.39, 2.49, 2.50**; **SM-laag** **3.52, 3.55, 3.56**.
-**ZZP-kansen:** **1.32, 1.34, 1.52, 1.55, 2.49, 3.52, 3.55, 3.56** (🟢 `FREELANCERS_EMPLOYEES`/ZZP), **1.36, 1.38, 1.40, 1.46, 1.47, 1.50, 1.51, 1.53, 1.54** ZZP-status onbekend; **1.49 ❌ ZZP niet mogelijk**, **1.54 ❌ ZZP niet mogelijk**.*
+*Van de **22 levende rollen** sluit er **7 vandaag (30-11)**, **3 op 01-12**, **8 op 02-12**, **1 op 03-12**, en **3 zonder deadline**.
+De **testlaag** is **1.38, 1.40, 1.51, 1.55, 1.57, 1.58, 1.59, 1.60, 1.61, 1.62, 1.63**; **PO-laag** **2.39, 2.50, 2.51, 2.52, 2.53, 2.56**; **SM-laag** **3.52, 3.56, 3.57, 3.58, 3.59, 3.60, 3.61, 3.62**.
+**ZZP-kansen:** **1.55, 1.56/3.56, 1.59, 1.62, 2.51, 3.52, 3.57, 3.58, 3.59, 3.60** (🟢 `FREELANCERS_EMPLOYEES`/ZZP), **1.38, 1.40, 1.51, 1.53, 1.57, 1.58, 1.60, 1.61, 1.63, 1.64, 1.65, 1.67, 1.68, 2.39, 2.50, 2.52, 2.53, 2.56, 3.57, 3.58, 3.61, 3.62** ZZP-status onbekend; **1.57 ❌ ZZP niet mogelijk**, **1.63 ❌ ZZP niet mogelijk**.*
 
 ### Overzicht wijzigingen t.o.v. 19-11-2026 (scan 19-11)
 
@@ -1930,6 +1977,11 @@ De **testlaag** is **1.29, 1.32, 1.34, 1.36, 1.38, 1.40, 1.46, 1.47, 1.49, 1.50,
 ---
 
 ## 6. CHANGELOG
+
+### 30-11-2026 (scan 30-11)
+- **Nieuw (1):** 1.68 (C8 Product Owner IVO Rechtspraak, deadline 30-11)
+- **Vervallen (7):** 1.32 (VT Testmanager deadline 26-11 verstreken), 2.49 (VT Product Owner C deadline 26-11 verstreken), 1.49 (HN Test Lead Engineer deadline 27-11 verstreken), 1.50 (C8 Senior Testengineer Mendix deadline 27-11 verstreken), 1.54 (NS Test Engineer deadline 27-11 verstreken), 1.63 (C8 Medior Tester deadline 27-11 verstreken), 2.54 (Hero PO Salesforce deadline 27-11 verstreken)
+- **Urgentie-update:** 1.38/1.51/1.55/1.56/3.56/1.57/1.59/2.51/1.68 sluiten **vandaag 30-11**; 1.40/1.67/2.52 sluiten **1-12**; 1.58/1.59/1.60/1.61/1.64/1.65/3.57/3.58/3.61/3.62/2.53 sluiten **2-12**; 1.61 sluit **3-12**
 
 ### 29-11-2026 (scan 29-11)
 - **Nieuw (15 kwaliteit/test/PO/SM):** 1.57 (NS Sr Testengineer IGJ), 1.58 (NS Test Engineer JOS Amersfoort), 1.59 (VT Test Engineer Stedin), 1.60 (VT Test Engineer JOS Defensie), 1.61 (VT Testautomatiseerder ReadyAPI/Playwright), 1.62 (VT Senior Test Automation Engineer Belastingdienst), 1.63 (C8 Medior Tester OM EMMA), 1.64 (C8 Senior Scrum Master IND), 1.65 (C8 Release Train Engineer RvIG), 1.66 (VT Meewerkend scrummaster/dev Justid), 1.67 (NS Senior Full Stack Dev+SM CIBG), 2.51 (VT PO Rechtspraak), 2.52 (VT PO Finance Rechtspraak), 2.53 (VT PO Finance Rechtspraak), 2.54 (Hero PO Salesforce Amsterdam), 2.55 (Hero PO Den Haag), 3.57 (C8 Senior Scrum Master IND), 3.58 (C8 Release Train Engineer RvIG), 3.59 (VT Meewerkend scrummaster/dev Justid), 3.60 (NS Senior Full Stack Dev+SM CIBG), 3.61 (VT Scrum Master Enablement Defensie), 3.62 (VT Senior Scrum Master IND)
@@ -1989,27 +2041,30 @@ De **testlaag** is **1.29, 1.32, 1.34, 1.36, 1.38, 1.40, 1.46, 1.47, 1.49, 1.50,
 
 ## 7. DIRECT LINKS
 
-*Stand 25-11-2026. Alleen de levende rollen staan bovenaan; de vervallen rollen (met bewijs) eronder.*
+*Stand 30-11-2026. Alleen de levende rollen staan bovenaan; de vervallen rollen (met bewijs) eronder.*
 
 | Functie | Status | Link |
 |---------|--------|------|
-| **1.34 Tester/Testcoördinator** | live — sluit **vandaag 25-11 09:28** | https://partner.vertage.com/inbox/all/396411 |
-| **1.36 Adviseur testautomatisering** | live — sluit **vandaag 25-11** | https://www.circle8.nl/opdracht/adviseur-testautomatisering_VNR-86545 |
-| **1.46 Agile Analist** 🆕 | live — sluit **vandaag 25-11** | https://www.circle8.nl/opdracht/agile-analist_VNR-86367 |
-| **1.47 Agile Analist** 🆕 | live — sluit **vandaag 25-11 16:00** | https://needstaffing.nl/Opdrachten/16009 |
-| **1.52 Senior Tosca Testconsultant** 🆕 | live — sluit **vandaag 25-11 10:00** | https://needstaffing.nl/Opdrachten/15998 |
-| **3.55 Scrummaster** 🆕 | live — sluit **vandaag 25-11 20:00** | https://partner.vertage.com/inbox/all/396627 |
-| **1.32 Testmanager** | live — sluit **26-11 07:59** | https://partner.vertage.com/inbox/all/396502 |
-| **2.49 Product Owner C** 🆕 | live — sluit **26-11 09:00** | https://partner.vertage.com/inbox/all/396748 |
-| **1.49 Test Lead Engineer** 🆕 | live — sluit **27-11 11:00** | https://www.harveynash.nl/vacatures/299921-Test-Lead-Engineer---16318 |
-| **1.50 Senior Testengineer Mendix** 🆕 | live — sluit **27-11** | https://www.circle8.nl/opdracht/senior-testengineer-mendix_VNR-86716 |
-| **1.54 Test Engineer** 🆕 | live — sluit **27-11 16:00** | https://needstaffing.nl/Opdrachten/16025 |
-| **3.52 Meewerkend scrummaster/development engineer** | live — sluit **30-11** | https://partner.vertage.com/inbox/all/396550 |
-| **1.38 Senior Test Engineer 3FTE** 🆕 | live — sluit **30-11** | https://www.circle8.nl/opdracht/senior-test-engineer-3fte_VNR-86663 |
-| **1.51 Senior Test Automation Engineer** 🆕 | live — sluit **30-11** | https://www.circle8.nl/opdracht/senior-(technisch)-test-automation-engineer_VNR-86666 |
-| **3.56 Scrummaster** 🆕 | live — sluit **30-11 12:57** | https://partner.vertage.com/inbox/all/396768 |
-| **1.55 Quality Control - QA Engineer** 🆕 | live — sluit **30-11 15:32** | https://partner.vertage.com/inbox/all/393681 |
+| **1.38 Senior Test Engineer 3FTE** 🆕 | live — sluit **vandaag 30-11** | https://www.circle8.nl/opdracht/senior-test-engineer-3fte_VNR-86663 |
+| **1.51 Senior Test Automation Engineer** 🆕 | live — sluit **vandaag 30-11** | https://www.circle8.nl/opdracht/senior-(technisch)-test-automation-engineer_VNR-86666 |
+| **1.55 Quality Control - QA Engineer** 🆕 | live — sluit **vandaag 30-11 15:32** | https://partner.vertage.com/inbox/all/393681 |
+| **1.56/3.56 Senior Full Stack Developer+Scrummaster** 🆕 | live — sluit **vandaag 30-11 12:57** | https://partner.vertage.com/inbox/all/396768 |
+| **1.57 Sr Testengineer SRQ209776** 🆕 | live — sluit **vandaag 30-11 10:00** | https://needstaffing.nl/Opdrachten/16029 |
+| **1.59 Meewerkend scrummaster/development engineer** 🆕 | live — sluit **vandaag 30-11 08:00** | https://partner.vertage.com/inbox/all/396596 |
+| **2.51 Product Owner Rechtspraak** 🆕 | live — sluit **vandaag 30-11 11:00** | https://partner.vertage.com/inbox/all/396811 |
+| **1.68 Product Owner** 🆕 | live — sluit **vandaag 30-11** | https://www.circle8.nl/opdracht/product-owner_VNR-86792 |
 | **1.40 Senior Test Automation Engineer** 🆕 | live — sluit **01-12 16:00** | https://needstaffing.nl/Opdrachten/16013 |
+| **1.67 Senior Full Stack Developer & SCRUM Master** 🆕 | live — sluit **01-12 10:00** | https://needstaffing.nl/Opdrachten/16033 |
+| **2.52 Product Owner Finance - Rechtspraak** 🆕 | live — sluit **01-12 08:00** | https://partner.vertage.com/inbox/all/396943 |
+| **1.58 Test Engineer JOS** 🆕 | live — sluit **02-12 20:30** | https://needstaffing.nl/Opdrachten/16046 |
+| **1.59 Test Engineer** 🆕 | live — sluit **02-12 08:00** | https://partner.vertage.com/inbox/all/396926 |
+| **1.60 Test Engineer JOS** 🆕 | live — sluit **02-12 09:00** | https://partner.vertage.com/inbox/all/396847 |
+| **1.61 Testautomatiseerder ReadyAPI/Playwright** 🆕 | live — sluit **03-12 11:00** | https://partner.vertage.com/inbox/all/396994 |
+| **1.64/3.57 Senior Scrum Master** 🆕 | live — sluit **02-12 16:00** | https://www.circle8.nl/opdracht/senior-scrum-master_VNR-86831 |
+| **1.65/3.58 Release Train Engineer** 🆕 | live — sluit **02-12 16:00** | https://www.circle8.nl/opdracht/release-train-engineer_VNR-86791 |
+| **3.61 Scrum Master Enablement** 🆕 | live — sluit **02-12 11:00** | https://partner.vertage.com/inbox/all/396916 |
+| **3.62 Senior Scrum Master** 🆕 | live — sluit **02-12 16:00** | https://partner.vertage.com/inbox/all/396935 |
+| **2.53 Product Owner Finance** 🆕 | live — sluit **02-12 08:00** | https://partner.vertage.com/inbox/all/396946 |
 | **1.53 IT Quality Manager** 🆕 | live — geen deadline | https://hero.eu/en/interim-opdrachten/kwaliteitsmanager-it-f356f93d |
 | **2.39 PO Harmonisation Agile Way of Working** | live — geen deadline (extend only) | https://hero.eu/en/interim-opdrachten/product-owner-harmonisering-agile-werkwijze-8b761f52 |
 | **2.50 Product Owner** 🆕 | live — geen deadline | https://hero.eu/interim-opdrachten/product-owner-bd8905ec |
@@ -2090,6 +2145,13 @@ De **testlaag** is **1.29, 1.32, 1.34, 1.36, 1.38, 1.40, 1.46, 1.47, 1.49, 1.50,
 | 1.52 | ~~Senior Tosca Testconsultant (NS 15998)~~ | FDC/SZW | Need Staffing | 25-11-2026 | Deadline verstreken |
 | 1.36 | ~~Adviseur testautomatisering (C8 VNR-86545)~~ | OM EMMA | Circle8 | 25-11-2026 | Deadline verstreken |
 | VNR-86500 | ~~Agile Analist (C8)~~ | (onbekend) | Circle8 | 23-11-2026 | Deadline verstreken |
+| 1.32 | ~~Testmanager (VT 396502)~~ | VWS | Vertage | 26-11-2026 | Deadline verstreken |
+| 2.49 | ~~Product Owner C (VT 396748)~~ | Alliander | Vertage | 26-11-2026 | Deadline verstreken |
+| 1.49 | ~~Test Lead Engineer (HN 299921)~~ | Enexis Netbeheer | Harvey Nash | 27-11-2026 | Deadline verstreken |
+| 1.50 | ~~Senior Testengineer Mendix (C8 VNR-86716)~~ | IGJ | Circle8 | 27-11-2026 | Deadline verstreken |
+| 1.54 | ~~Test Engineer (NS 16025)~~ | CJIB | Need Staffing | 27-11-2026 | Deadline verstreken |
+| 1.63 | ~~Medior Tester (C8 VNR-86770)~~ | OM EMMA | Circle8 | 27-11-2026 | Deadline verstreken |
+| 2.54 | ~~Product Owner Salesforce (Hero)~~ | (anoniem) | Hero.eu | 27-11-2026 | Deadline verstreken |
 
 ---
 
@@ -2474,6 +2536,62 @@ De **testlaag** is **1.29, 1.32, 1.34, 1.36, 1.38, 1.40, 1.46, 1.47, 1.49, 1.50,
 - **Portal**: Circle8 (VNR-86589)
 - **Deadline**: 24-11-2026 — **verstreken**
 - **Reden**: Deadline verstreken; niet meer actief
+
+---
+
+#### ~~1.32 Testmanager (Vertage 396502)~~ ❌ VERVALLEN (26-11-2026)
+- **Organisatie**: Ministerie van Volksgezondheid, Welzijn en Sport (VWS)
+- **Portal**: Vertage (396502)
+- **Deadline**: 26-11-2026 07:59 — **verstreken**
+- **Reden**: Deadline verstreken; verdwenen uit Vertage API
+
+---
+
+#### ~~2.49 Product Owner C (Vertage 396748)~~ ❌ VERVALLEN (26-11-2026)
+- **Organisatie**: Alliander
+- **Portal**: Vertage (396748)
+- **Deadline**: 26-11-2026 09:00 — **verstreken**
+- **Reden**: Deadline verstreken; verdwenen uit Vertage API
+
+---
+
+#### ~~1.49 Test Lead Engineer (Harvey Nash 299921)~~ ❌ VERVALLEN (27-11-2026)
+- **Organisatie**: Enexis Netbeheer
+- **Portal**: Harvey Nash (299921)
+- **Deadline**: 27-11-2026 11:00 — **verstreken**
+- **Reden**: Deadline verstreken; niet meer in Harvey Nash lijst
+
+---
+
+#### ~~1.50 Senior Testengineer Mendix (Circle8 VNR-86716)~~ ❌ VERVALLEN (27-11-2026)
+- **Organisatie**: Inspectie Gezondheidszorg en Jeugd (IGJ)
+- **Portal**: Circle8 (VNR-86716)
+- **Deadline**: 27-11-2026 — **verstreken**
+- **Reden**: Deadline verstreken; niet meer actief
+
+---
+
+#### ~~1.54 Test Engineer (Need Staffing 16025)~~ ❌ VERVALLEN (27-11-2026)
+- **Organisatie**: Centraal Justitieel Incassobureau (CJIB)
+- **Portal**: Need Staffing (16025)
+- **Deadline**: 27-11-2026 16:00 — **verstreken**
+- **Reden**: Deadline verstreken; niet meer actief
+
+---
+
+#### ~~1.63 Medior Tester (Circle8 VNR-86770)~~ ❌ VERVALLEN (27-11-2026)
+- **Organisatie**: Openbaar Ministerie (EMMA programma)
+- **Portal**: Circle8 (VNR-86770)
+- **Deadline**: 27-11-2026 — **verstreken**
+- **Reden**: Deadline verstreken; niet meer actief
+
+---
+
+#### ~~2.54 Product Owner Salesforce (Hero)~~ ❌ VERVALLEN (27-11-2026)
+- **Organisatie**: (Anoniem via Hero)
+- **Portal**: Hero.eu
+- **Deadline**: 27-11-2026 — **verstreken**
+- **Reden**: Deadline verstreken; niet meer in lijst
 
 ---
 
