@@ -3,720 +3,541 @@ layout: default
 title: Kwaliteitscoach, Product Owner & Scrum Master — Detacheringsoverzicht
 ---
 # Kwaliteitscoach, Product Owner & Scrum Master — Detacheringsoverzicht
-
-*Bijgewerkt: 2026-12-13 — 48 actuele rollen op 5 portalen*
+*Bijgewerkt: 2026-12-14 — 28 actuele rollen op 5 portalen*
 
 ## Kwaliteit & Test rollen
 
-### 1.1 Test Engineer (Enexis)
+### 1.1 Tester (Politie)
 
 | Item | Details |
 |------|---------|
-| **Organisatie** | Enexis |
-| **Locatie** | Den Bosch, Noord-Brabant |
-| **Uren** | 32-40 uur per week |
-| **Deadline** | 16-11-2026 (verlopen) |
-| **ZZP** | Nee |
-| **Via** | Harvey Nash — [vacature](https://www.harveynash.nl/vacatures/299784-4e-ronde-Test-Engineer---16346) |
-
-**Kern**: Ervaren Test Engineer voor DevOps-team Helios bij Enexis. Hands-on testautomatisering in Tosca (AS1, AS2, TDS1 certificering vereist), handmatige testen, systeem-/integratie-/ketentesten. Werkt 50/50 op locatie en thuis.
-
----
-
-### 1.2 Testmanager (OCW)
-
-| Item | Details |
-|------|---------|
-| **Organisatie** | Ministerie van OCW |
-| **Locatie** | Den Haag (hybride, naar Utrecht/Amersfoort) |
-| **Uren** | 32 uur per week |
-| **Deadline** | 04-12-2026 14:00 (verlopen) |
-| **ZZP** | Nee |
-| **Via** | Need Staffing — [opdracht](https://needstaffing.nl/Opdrachten/16085) |
-
-**Kern**: Testmanager voor Proza-omgeving (xECM/AppWorks) bij OCW. Zorgt voor betere afstemming testactiviteiten over OCW DO's, testautomatisering en representatieve OTA-omgeving. TMAP vereist, minimaal 4 jaar ervaring.
-
----
-
-### 1.3 Senior (Technisch) Test Automation Engineer (Belastingdienst)
-
-| Item | Details |
-|------|---------|
-| **Organisatie** | Belastingdienst |
-| **Locatie** | Apeldoorn (1-2 dagen op kantoor) |
+| **Organisatie** | Politie (via Harvey Nash) |
+| **Locatie** | Rotterdam, Zuid-Holland |
 | **Uren** | 36 uur per week |
-| **Deadline** | 14-12-2026 |
+| **Deadline** | 16 december 2026 09:00 |
+| **ZZP** | Nee |
+| **Via** | Harvey Nash — https://www.harveynash.nl/vacatures/300138-Tester |
+
+**Kern**: Voor de Politie wordt een tester gezocht voor data-integratietesten in een complexe BI-omgeving (SQL, Informatica, Python, DBT, Apache Iceberg, Trino). Opdracht duurt 12 maanden, 1-2 dagen op kantoor. Screening type BO vereist.
+
+### 1.2 Senior (Technisch) Test Automation Engineer
+
+| Item | Details |
+|------|---------|
+| **Organisatie** | Belastingdienst (via Circle8) |
+| **Locatie** | Apeldoorn, Gelderland |
+| **Uren** | 36 uur per week |
+| **Deadline** | 14 december 2026 17:00 |
 | **ZZP** | Nee (alleen via FixedToday) |
-| **Via** | Circle8 — [opdracht](https://www.circle8.nl/opdracht/senior-(technisch)-test-automation-engineer_VNR-86666) |
+| **Via** | Circle8 — https://www.circle8.nl/opdracht/senior-(technisch)-test-automation-engineer_VNR-86666 |
 
-**Kern**: Technische Test Automation Engineer voor GKT Webdevelopment Team 1. Robot Framework (5 jaar), Playwright, CI/CD (Jenkins, Git, WireMock, Groovy), Java unit-/integratietesten interpreteren. OpenShift/Tekton/ArgoCD is pré.
+**Kern**: Robot Framework, Playwright, CI/CD (Jenkins, Git, WireMock, Groovy), OpenShift/Tekton. Werkt in zelfsturend DevOps-team aan webapplicaties en REST API's. Minimaal 5 jaar ervaring, HBO werk- en denkniveau. Minimaal 1-2 dagen op kantoor (Walterbosch Complex).
 
----
-
-### 1.4 Senior (Technisch) Test Automation Engineer 2026-GV-0567 (Belastingdienst)
+### 1.3 Senior Quality Assurance Engineer
 
 | Item | Details |
 |------|---------|
-| **Organisatie** | Belastingdienst |
-| **Locatie** | Apeldoorn (1-2 dagen op kantoor) |
+| **Organisatie** | UWV (via Circle8) |
+| **Locatie** | Den Haag, Zuid-Holland |
 | **Uren** | 36 uur per week |
-| **Deadline** | 15-12-2026 16:00 |
-| **ZZP** | Nee |
-| **Via** | Need Staffing — [opdracht](https://needstaffing.nl/Opdrachten/16132) |
+| **Deadline** | 28 oktober 2026 (verlopen) |
+| **ZZP** | Nee (alleen via FixedToday) |
+| **Via** | Circle8 — https://www.circle8.nl/opdracht/senior-quality-assurance-engineer_VNR-85930/sollicitatie |
 
-**Kern**: Test Automation Engineer voor DevOps-team. Robot Framework (5 jaar), Playwright, Python, CI/CD (Jenkins, Git, WireMock, Groovy), OpenShift/ArgoCD/Tekton is pré. Java unit-/integratietesten interpreteren. ZZP niet toegestaan.
+**Kern**: Senior QA Engineer voor UWV. Deadline is verlopen (28-10-2026), maar opdracht kan nog actueel zijn voor late inzending.
 
----
-
-### 1.5 Testmanagement 26120029 — Senior Test Automation Engineer (DUO)
+### 1.4 Senior Tester
 
 | Item | Details |
 |------|---------|
-| **Organisatie** | DUO (Dienst Uitvoering Onderwijs) |
-| **Locatie** | Groningen (min. 2 dagen op kantoor) |
+| **Organisatie** | Belastingdienst (via Circle8) |
+| **Locatie** | Almelo, Overijssel |
 | **Uren** | 36 uur per week |
-| **Deadline** | 08-12-2026 11:00 (verlopen) |
-| **ZZP** | Nee |
-| **Via** | Need Staffing — [opdracht](https://needstaffing.nl/Opdrachten/16107) |
+| **Deadline** | 27 oktober 2026 (verlopen) |
+| **ZZP** | Nee (alleen via FixedToday) |
+| **Via** | Circle8 — https://www.circle8.nl/opdracht/senior-tester_VNR-85860/sollicitatie |
 
-**Kern**: Senior Test Automation Engineer in DevOps-team Denali. Java, Cucumber, Playwright, Spring/Spring Boot/Maven, REST-microservices testen. WireMock voor mocking, Angular frontend. ISTQB/TMap NEXT vereist, 6+ jaar testervaring.
+**Kern**: Senior Tester bij Belastingdienst. Deadline verlopen (27-10-2026), startdatum was 30-11-2026.
 
----
-
-### 1.6 Test Engineer 26110251 — Senior Test Engineer (CJIB)
+### 1.5 Test Engineer 26110251
 
 | Item | Details |
 |------|---------|
-| **Organisatie** | CJIB |
-| **Locatie** | Leeuwarden (hybride, 2 dagen op locatie) |
+| **Organisatie** | CJIB (via Need Staffing) |
+| **Locatie** | Leeuwarden, Friesland (hybride, 2x op locatie) |
 | **Uren** | 36 uur per week |
-| **Deadline** | 27-11-2026 16:00 (verlopen) |
-| **ZZP** | Nee |
-| **Via** | Need Staffing — [opdracht](https://needstaffing.nl/Opdrachten/16025) |
-
-**Kern**: Senior Test Engineer in DevOps-team. Java-applicaties testen, applicatielogging interpreteren, SQL, queueing/asynchroon berichtenverkeer. T-shaped werkwijze, geautomatiseerde testscripts, TMap/ISTQB Advanced vereist.
-
----
-
-### 1.7 Senior Java testautomation engineer IBA 2026-IBS-0617 (Belastingdienst)
-
-| Item | Details |
-|------|---------|
-| **Organisatie** | Belastingdienst |
-| **Locatie** | Apeldoorn |
-| **Uren** | 36 uur per week |
-| **Deadline** | 18-12-2026 16:00 |
+| **Deadline** | 27 november 2026 (verlopen) |
 | **ZZP** | Niet vermeld |
-| **Via** | Need Staffing — [opdracht](https://needstaffing.nl/Opdrachten/16172) |
+| **Via** | Need Staffing — https://needstaffing.nl/Opdrachten/16025 |
 
-**Kern**: Senior T-shape tester voor IBA/BRG teams. Java, Cucumber, API testen, OpenShift, DevOps. 5+ jaar testautomation, Java, Cucumber. Scrum-team met 2e senior tester.
+**Kern**: Senior Test Engineer in DevOps-team, Java-applicaties, geautomatiseerde testen, TMap/ISTQB Advanced vereist. Start 4-1-2027, 12 maanden met 2x verlenging.
 
----
-
-### 1.8 Test Engineer JOS 25829564 (Defensie)
+### 1.6 Test Engineer JOS 25829564
 
 | Item | Details |
 |------|---------|
-| **Organisatie** | Ministerie van Defensie (JIVC/Landgebonden IT) |
-| **Locatie** | Amersfoort (3 dagen op locatie) & hybride |
+| **Organisatie** | JIVC/Landgebonden IT (via Need Staffing) |
+| **Locatie** | Amersfoort, Utrecht (3 dagen op locatie, hybride) |
 | **Uren** | 32 uur per week |
-| **Deadline** | 02-12-2026 20:30 (verlopen) |
+| **Deadline** | 2 december 2026 (verlopen) |
 | **ZZP** | Niet vermeld |
-| **Via** | Need Staffing — [opdracht](https://needstaffing.nl/Opdrachten/16046) |
+| **Via** | Need Staffing — https://needstaffing.nl/Opdrachten/16046 |
 
-**Kern**: Test Engineer voor mission-critical militaire toepassingen (JOS). Schietveiligheid, commandovoering. Testgevallen uitvoeren, bevindingen vastleggen, systeemintegratietesten, veldtesten coördineren. 3+ jaar ervaring.
+**Kern**: Test Engineer voor militaire applicaties (JOS), veldtesten, systeemintegratietesten. Start 1-2-2027, 12 maanden.
 
----
-
-### 1.9 Functioneel Tester ECM / OpenText SIRIS (EZK)
+### 1.7 Testmanager
 
 | Item | Details |
 |------|---------|
-| **Organisatie** | Ministerie van Economische Zaken |
-| **Locatie** | Den Haag (hybride) |
+| **Organisatie** | OCW Proza (via Need Staffing) |
+| **Locatie** | Den Haag, Zuid-Holland |
+| **Uren** | 32 uur per week |
+| **Deadline** | 4 december 2026 (verlopen) |
+| **ZZP** | Niet vermeld |
+| **Via** | Need Staffing — https://needstaffing.nl/Opdrachten/16085 |
+
+**Kern**: Testmanager voor OCW Proza (xECM, AppWorks), teststrategie, testautomatisering, OTA-omgeving. TMAP vereist, minimaal 4 jaar ervaring, kennis OCW Proza. Start 4-1-2027, 6 maanden.
+
+### 1.8 Senior (Technisch) Test Automation Engineer 2026-GV-0567
+
+| Item | Details |
+|------|---------|
+| **Organisatie** | Belastingdienst (via Need Staffing) |
+| **Locatie** | Apeldoorn, Gelderland |
 | **Uren** | 36 uur per week |
-| **Deadline** | 15-12-2026 16:00 |
-| **ZZP** | Niet vermeld |
-| **Via** | Need Staffing — [opdracht](https://needstaffing.nl/Opdrachten/16162) |
+| **Deadline** | 15 december 2026 16:00 |
+| **ZZP** | Nee |
+| **Via** | Need Staffing — https://needstaffing.nl/Opdrachten/16132 |
 
-**Kern**: Functioneel Tester voor OpenText SIRIS (ECM Suite 16). Agile/Scrum, Jira, GAT ondersteunen, testscripts, testrapportages. TMap-certificering, 3+ jaar OpenText ervaring vereist.
+**Kern**: Robot Framework, Playwright, Python, CI/CD (Jenkins, Git, WireMock, Groovy), OpenShift/ArgoCD/Tekton. 5 jaar DevOps, 5 jaar Robot Framework, 3 jaar CI/CD. HBO werk- en denkniveau. Minimaal 1-2 dagen op kantoor.
 
----
-
-### 1.10 Testcoördinator (Universiteit Utrecht)
+### 1.9 Functioneel Tester ECM / OpenText SIRIS
 
 | Item | Details |
 |------|---------|
-| **Organisatie** | Universiteit Utrecht |
-| **Locatie** | Utrecht (hybride 50/50) |
+| **Organisatie** | Ministerie van Economische Zaken (via Need Staffing) |
+| **Locatie** | Den Haag, Zuid-Holland (hybride) |
 | **Uren** | 36 uur per week |
-| **Deadline** | Niet vermeld |
-| **ZZP** | Alleen bureaus/bemiddelaars |
-| **Via** | Hero.eu — [opdracht](https://hero.eu/interim-opdrachten/testcoordinator-00efb900) |
-
-**Kern**: Testcoördinator voor Programma Asturias. GAT organiseren en begeleiden bij SAP S/4HANA en SuccessFactors implementatie.
-
----
-
-### 1.11 Interim Testcoördinator Dataplatform
-
-| Item | Details |
-|------|---------|
-| **Organisatie** | Niet vermeld (overheid) |
-| **Locatie** | Den Haag (hybride 50/50) |
-| **Uren** | 24 uur per week |
-| **Deadline** | Niet vermeld |
-| **ZZP** | Alleen bureaus/bemiddelaars |
-| **Via** | Hero.eu — [opdracht](https://hero.eu/interim-opdrachten/interim-testcoordinator-dataplatform-67d45ed8) |
-
-**Kern**: Testcoördinator voor datamigratie naar nieuw dataplatform. Gebruikersparticipatie coördineren, datamigratie begeleiden, GAT organiseren/uitvoeren.
-
----
-
-### 1.12 Kwaliteitsmanager / Testautomatiseerder (ICTU/Rijkswaterstaat)
-
-| Item | Details |
-|------|---------|
-| **Organisatie** | ICTU / Rijkswaterstaat |
-| **Locatie** | Den Haag (hybride in overleg) |
-| **Uren** | Niet vermeld |
-| **Deadline** | Niet vermeld |
-| **ZZP** | Alleen bureaus/bemiddelaars |
-| **Via** | Hero.eu — [opdracht](https://hero.eu/interim-opdrachten/kwaliteitsmanager-testautomatiseerder-bd55c2df) |
-
-**Kern**: Kwaliteitsmanager Testautomatisering voor ENIAMS en MTM-Next. Onafhankelijk kwaliteitsadvies combineren met hands-on testautomatisering. MTM2 modernisering (verkeersleiding hoofwegennet).
-
----
-
-### 1.13 Testcoördinator (ICTAR, Almere)
-
-| Item | Details |
-|------|---------|
-| **Organisatie** | ICTAR (nieuwe IV-organisatie) |
-| **Locatie** | Almere |
-| **Uren** | 36 uur per week |
-| **Deadline** | Niet vermeld |
-| **ZZP** | Alleen bureaus/bemiddelaars |
-| **Via** | Hero.eu — [opdracht](https://hero.eu/interim-opdrachten/testcoordinator-2606e30d) |
-
-**Kern**: Testcoördicator met regie over volledige testtraject van kritische projecten. Kwaliteit van software, processen en ketens borgen.
-
----
-
-### 1.14 Testcoördinator Azure Migratie (Tweede Kamer)
-
-| Item | Details |
-|------|---------|
-| **Organisatie** | Tweede Kamer der Staten-Generaal |
-| **Locatie** | Den Haag (hybride in overleg) |
-| **Uren** | 36 uur per week |
-| **Deadline** | Niet vermeld |
-| **ZZP** | Alleen bureaus/bemiddelaars |
-| **Via** | Hero.eu — [opdracht](https://hero.eu/interim-opdrachten/testcoordinator-azure-migratie-6ece8f34) |
-
-**Kern**: Testcoördinator voor migratie bedrijfsapplicaties naar FlexInfra-platform. Integrale regie op alle testactiviteiten, infrastructuur en applicaties veranderen gelijktijdig.
-
----
-
-### 1.15 Test Manager (Zwolle)
-
-| Item | Details |
-|------|---------|
-| **Organisatie** | Niet vermeld (business unit ICT) |
-| **Locatie** | Zwolle (hybride 50/50) |
-| **Uren** | 32-40 uur per week |
-| **Deadline** | Niet vermeld |
+| **Deadline** | 15 december 2026 16:00 |
 | **ZZP** | Niet vermeld |
-| **Via** | Hero.eu — [opdracht](https://hero.eu/en/interim-opdrachten/testmanager-4666fc3f) |
+| **Via** | Need Staffing — https://needstaffing.nl/Opdrachten/16162 |
 
-**Kern**: Test Manager/Test Consultant voor SSAM-project. SAP-landschap (S/4HANA, FSM, SSAM, LIMS), end-to-end ketentesten borgen voor volledige rollout.
+**Kern**: Functioneel tester voor ECM-zaaksysteem SIRIS (OpenText) in DevOps-teams. Jira, testscripts, GAT-ondersteuning. Start 4-1-2027, 4 maanden met 2x verlenging.
 
----
-
-### 1.16 Test Automation Engineer (Utrecht)
+### 1.10 Test Engineer
 
 | Item | Details |
 |------|---------|
-| **Organisatie** | Niet vermeld |
-| **Locatie** | Utrecht (op locatie) |
-| **Uren** | 36 uur per week |
-| **Deadline** | Niet vermeld |
-| **ZZP** | Niet vermeld |
-| **Via** | Hero.eu — [opdracht](https://hero.eu/en/interim-opdrachten) |
-
-**Kern**: Test Automation Engineer in ICT & Data domein.
-
----
-
-### 1.17 Quality Manager / Test Automation Engineer (Den Haag)
-
-| Item | Details |
-|------|---------|
-| **Organisatie** | Niet vermeld |
-| **Locatie** | Den Haag (hybride in overleg) |
-| **Uren** | Niet vermeld |
-| **Deadline** | Niet vermeld |
-| **ZZP** | Niet vermeld |
-| **Via** | Hero.eu — [opdracht](https://hero.eu/en/interim-opdrachten) |
-
-**Kern**: Quality Manager / Test Automation Engineer in ICT & Data domein.
-
----
-
-### 1.18 Test Engineer (Defensie, Amersfoort)
-
-| Item | Details |
-|------|---------|
-| **Organisatie** | Ministerie van Defensie |
-| **Locatie** | Amersfoort (hybride 50/50) |
-| **Uren** | 38 uur per week |
-| **Deadline** | Niet vermeld |
-| **ZZP** | Niet vermeld |
-| **Via** | Hero.eu — [opdracht](https://hero.eu/en/interim-opdrachten/test-engineer-6d90d132) |
-
-**Kern**: Test Engineer voor hoog-geclassificeerde netwerkinfrastructuur TITAAN. Multidisciplinair team, operationele impact op beveiliging Nederland. Verlenging voor bestaande kandidaat.
-
----
-
-### 1.19 Test Engineer (Energie/Netbeheer, Amersfoort)
-
-| Item | Details |
-|------|---------|
-| **Organisatie** | Niet vermeld (energiesector) |
-| **Locatie** | Amersfoort (hybride 50/50) |
+| **Organisatie** | Energiesector (via Hero.eu) |
+| **Locatie** | Amersfoort, Utrecht (hybride 50/50) |
 | **Uren** | 40 uur per week |
 | **Deadline** | Niet vermeld |
 | **ZZP** | Niet vermeld |
-| **Via** | Hero.eu — [opdracht](https://hero.eu/interim-opdrachten/test-engineer-05f8cde4) |
+| **Via** | Hero.eu — https://hero.eu/interim-opdrachten/test-engineer-05f8cde4 |
 
-**Kern**: Test Engineer voor software die Nederlands elektriciteitsnet raakt. System Team, innovatieve standaarden testautomatisering, energietransitie.
+**Kern**: Test Engineer voor software die het Nederlandse elektriciteitsnet raakt. Werkt in System Team aan testautomatisering voor energietransitie.
 
----
-
-### 1.20 Testcoördinator EPD Noord (Groningen)
+### 1.11 Test Manager
 
 | Item | Details |
 |------|---------|
-| **Organisatie** | Klant in regio Groningen (ziekenhuizen) |
-| **Locatie** | Groningen (hybride 50/50) |
+| **Organisatie** | Business unit ICT (via Hero.eu) |
+| **Locatie** | Zwolle, Overijssel (hybride 50/50) |
+| **Uren** | 32–40 uur per week |
+| **Deadline** | Niet vermeld |
+| **ZZP** | Niet vermeld |
+| **Via** | Hero.eu — https://hero.eu/en/interim-opdrachten/testmanager-4666fc3f |
+
+**Kern**: Test Manager/Test Consultant voor SSAM-project in SAP-landschap (S/4HANA, FSM, SSAM, LIMS). Kwaliteitsborging end-to-end kettingtesten voor volledige rollout.
+
+### 1.12 Kwaliteitsmanager / Testautomatiseerder
+
+| Item | Details |
+|------|---------|
+| **Organisatie** | ICTU / Rijkswaterstaat (via Hero.eu) |
+| **Locatie** | Den Haag, Zuid-Holland (hybride) |
+| **Uren** | Niet vermeld |
+| **Deadline** | Niet vermeld |
+| **ZZP** | Alleen voor bureaus/bemiddelaars |
+| **Via** | Hero.eu — https://hero.eu/interim-opdrachten/kwaliteitsmanager-testautomatiseerder-bd55c2df |
+
+**Kern**: Kwaliteitsmanager Testautomatisering voor ENIAMS en MTM-Next (missiekritiek verkeerssysteem). Onafhankelijk kwaliteitsadvies gecombineerd met hands-on testautomatisering.
+
+### 1.13 Kwaliteitsmanager IT
+
+| Item | Details |
+|------|---------|
+| **Organisatie** | Rijksdienst voor Identiteitsgegevens (via Hero.eu) |
+| **Locatie** | Den Haag, Zuid-Holland (hybride) |
 | **Uren** | 36 uur per week |
 | **Deadline** | Niet vermeld |
-| **ZZP** | Alleen ZZP of eigen payroll |
-| **Via** | Hero.eu — [opdracht](https://hero.eu/interim-opdrachten/testcoordinator-epd-noord-fcd62f08) |
+| **ZZP** | Alleen voor bureaus/bemiddelaars |
+| **Via** | Hero.eu — https://hero.eu/interim-opdrachten/kwaliteitsmanager-it-f356f93d |
 
-**Kern**: Testcoördinator EPD Noord voor drie ziekenhuizen. Regie op testen voor nieuw EPD-dossier. Alleen ZZP/eigen payroll.
+**Kern**: Kwaliteitsmanager IT voor de hele IT-keten achter Basisregistratie Personen en reisdocumenten. Ruimte voor initiatief in processen, meetmethoden, rapportages.
 
----
-
-### 1.21 Test Manager (DAF, Eindhoven)
+### 1.14 Interim Testcoördinator Dataplatform
 
 | Item | Details |
 |------|---------|
-| **Organisatie** | DAF |
-| **Locatie** | Eindhoven (op locatie) |
-| **Uren** | 36-40 uur per week |
+| **Organisatie** | Overheid (via Hero.eu) |
+| **Locatie** | Den Haag, Zuid-Holland (hybride 50/50) |
+| **Uren** | 24 uur per week |
 | **Deadline** | Niet vermeld |
-| **ZZP** | DetaVast (meerdere jaren) |
-| **Via** | Hero.eu — [opdracht](https://hero.eu/interim-opdrachten/test-manager-65bede40) |
+| **ZZP** | Alleen voor bureaus/bemiddelaars |
+| **Via** | Hero.eu — https://hero.eu/interim-opdrachten/interim-testcoordinator-dataplatform-67d45ed8 |
 
-**Kern**: Test Manager bij DAF. DetaVast-aanvraag meerdere jaren, veel op locatie aanwezigheid vereist.
+**Kern**: Testcoördinator voor implementatie nieuw dataplatform, migratie van twee systemen, gebruikersacceptatietesten (GAT), verbindende schakel tussen gebruikers, werkgroep, leverancier.
 
----
-
-### 1.22 Procesleider Testservices (ProRail)
+### 1.15 Testcoördinator
 
 | Item | Details |
 |------|---------|
-| **Organisatie** | ProRail (ERTMS-programma) |
-| **Locatie** | Utrecht |
+| **Organisatie** | ICTAR (via Hero.eu) |
+| **Locatie** | Almere, Flevoland |
 | **Uren** | 36 uur per week |
-| **Deadline** | 23-11-2026 (verlopen) |
-| **ZZP** | ZZP of detachering mogelijk |
-| **Via** | Circle8 — [opdracht](https://www.circle8.nl/opdracht/procesleider-testservices_VNR-86506/opdracht/procesleider-testservices_VNR-86506) |
+| **Deadline** | Niet vermeld |
+| **ZZP** | Niet vermeld |
+| **Via** | Hero.eu — https://hero.eu/interim-opdrachten/testcoordinator-2606e30d |
 
-**Kern**: Procesleider Testservices voor ERTMS. Onafhankelijke testvrijgaven, traceability matrices, risicogebaseerde teststrategie, OTAP/acceptatieprocessen advies. 8-10 jaar Testmanager ervaring, TMAP/ISTQB Advanced/Expert.
+**Kern**: Testcoördinator binnen ICTAR (nieuwe IV-organisatie), leiding over volledige testtraject kritische projecten, kwaliteitsborging software, processen, ketens.
 
----
+### 1.16 Test Automation Engineer (Vertage)
+
+| Item | Details |
+|------|---------|
+| **Organisatie** | Ministerie van Volksgezondheid, Welzijn en Sport (via Vertage) |
+| **Locatie** | Den Haag, Zuid-Holland |
+| **Uren** | 24 - 36 uur per week |
+| **Deadline** | 15 december 2026 |
+| **ZZP** | Nee (doorleenconstructie niet toegestaan) |
+| **Via** | Vertage — https://partner.vertage.com/inbox/all/397753?searchTerm=test |
+
+**Kern**: Test Automation Engineer voor PGB2.0 (persoonsgebonden budget). C#/.NET, ReqnRoll/SpecFlow, Cypress, SQL, TypeScript, Azure DevOps. Functionele, integratie- en API-tests automatiseren. Start 16-1-2027, eind 31-12-2027. Hybride.
+
+### 1.17 Test Automation Engineer (Vertage - duplicate listing)
+
+| Item | Details |
+|------|---------|
+| **Organisatie** | Ministerie van Volksgezondheid, Welzijn en Sport (via Vertage) |
+| **Locatie** | Den Haag, Zuid-Holland |
+| **Uren** | 24 - 36 uur per week |
+| **Deadline** | 15 december 2026 |
+| **ZZP** | Nee (doorleenconstructie niet toegestaan) |
+| **Via** | Vertage — https://partner.vertage.com/inbox/all/397820?searchTerm=test |
+
+**Kern**: Dubbele aanbieding van bovenstaande opdracht (HFVWS001302 / SRQ209658).
 
 ## Product Owner rollen
 
-### 2.1 Product Owner (Menzis)
+### 2.1 Product Owner Verambtelijking
 
 | Item | Details |
 |------|---------|
-| **Organisatie** | Menzis |
-| **Locatie** | Wageningen/Enschede |
+| **Organisatie** | Belastingdienst (via Circle8) |
+| **Locatie** | Apeldoorn, Gelderland |
 | **Uren** | 36 uur per week |
-| **Deadline** | 11-12-2026 (verlopen) |
-| **ZZP** | Nee (alleen detachering) |
-| **Via** | Harvey Nash — [vacature](https://www.harveynash.nl/vacatures/300098-Product-Ower) |
-
-**Kern**: Product Owner IV Zorgkantoor. Backlogbeheer, prioritering IV-werkzaamheden, sprintplanning, stakeholdermanagement (MT Zorgkantoor, beleidsteams, collega-PO's). Wlz-kennis, PSPO II/SAFe/Kanban/Lean gecertificeerd.
-
----
-
-### 2.2 Product Owner Werkplek & Support (Univé)
-
-| Item | Details |
-|------|---------|
-| **Organisatie** | Univé |
-| **Locatie** | Zwolle/Assen (1 vaste teamdag per week, afwisselend) |
-| **Uren** | 32-40 uur per week |
-| **Deadline** | 23-11-2026 (verlopen) |
-| **ZZP** | Niet vermeld |
-| **Via** | Harvey Nash — [vacature](https://www.harveynash.nl/vacatures/299857-Product-Owner-Werkplek-Support) |
-
-**Kern**: Product Owner voor werkplekdienstverlening (M365, randapparatuur, support, servicedesk). Visie, roadmap, backlog, prioritering, leverancierssturing (externe servicedesk). Microsoft 365 affiniteit, geen diepgaande tech expertise nodig.
-
----
-
-### 2.3 Product Owner (Belastingdienst, Apeldoorn)
-
-| Item | Details |
-|------|---------|
-| **Organisatie** | Belastingdienst |
-| **Locatie** | Apeldoorn |
-| **Uren** | 36 uur per week |
-| **Deadline** | 11-12-2026 (verlopen) |
+| **Deadline** | 4 december 2026 (verlopen) |
 | **ZZP** | Nee (alleen via FixedToday) |
-| **Via** | Circle8 — [opdracht](https://www.circle8.nl/opdracht/product-owner_VNR-87073) |
+| **Via** | Circle8 — https://www.circle8.nl/opdracht/product-owner-verambtelijking_VNR-86918/sollicitatie |
 
-**Kern**: Product Owner voor mainframe-ontwikkelstraat modernisering (COBOL, Endevor → Git/IBM DBB/Wazi Deploy, z/OS Connect). SAFe PO/PM certificering, HBO, grote nieuwe functionaliteiten binnen planning realiseren.
+**Kern**: Product Owner voor verambtelijking. Deadline verlopen (4-12-2026), start was 1-12-2026, 1 maand, schaal 11.
 
----
-
-### 2.4 Product Owner Onderzoeks- en Dataloket (RIVM)
+### 2.2 Product Owner
 
 | Item | Details |
 |------|---------|
-| **Organisatie** | RIVM |
-| **Locatie** | Bilthoven |
+| **Organisatie** | UWV (via Circle8) |
+| **Locatie** | Den Haag, Zuid-Holland |
 | **Uren** | 36 uur per week |
-| **Deadline** | 09-12-2026 (verlopen) |
+| **Deadline** | 28 oktober 2026 (verlopen) |
 | **ZZP** | Nee (alleen via FixedToday) |
-| **Via** | Circle8 — [opdracht](https://www.circle8.nl/opdracht/product-owner-onderzoeks--en-dataloket_VNR-86969) |
+| **Via** | Circle8 — https://www.circle8.nl/opdracht/product-owner_VNR-85909/sollicitatie |
 
-**Kern**: Product Owner voor Onderzoeks- en Dataloket (ODL). Coördinatieteam aansturen, SLA's borgen, financiële gezondheid monitoren, dienst doorontwikkelen, prioriteiten stellen met andere PO's. HBO/WO, 5+ jaar, 2+ jaar PO ervaring.
+**Kern**: Product Owner bij UWV. Deadline verlopen (28-10-2026), start was 16-11-2026, 2 maanden, schaal 12.
 
----
-
-### 2.5 Product Owner SRQ213650 (VWS)
+### 2.3 Product Owner SRQ213650
 
 | Item | Details |
 |------|---------|
-| **Organisatie** | VWS (iRealisatie / Mijn Gezondheidsoverzicht) |
-| **Locatie** | Den Haag en thuis |
+| **Organisatie** | Ministerie van VWS / iRealisatie (via Need Staffing) |
+| **Locatie** | Den Haag, Zuid-Holland (en thuis) |
 | **Uren** | 24 uur per week |
-| **Deadline** | 17-12-2026 10:00 |
-| **ZZP** | Ja (dubbele doorleen niet toegestaan) |
-| **Via** | Need Staffing — [opdracht](https://needstaffing.nl/Opdrachten/16180) |
+| **Deadline** | 17 december 2026 10:00 |
+| **ZZP** | Ja (dubbele doorleenconstructie niet toegestaan) |
+| **Via** | Need Staffing — https://needstaffing.nl/Opdrachten/16180 |
 
-**Kern**: Product Owner voor EHDS-verkenning (European Health Data Space). Multidisciplinair team (architect, service designer, BA, jurist) aansturen, burgerrechten vertalen naar ontwerpkeuzes/user stories, afstemmen met VWS, MedMij, Patiëntenfederatie. WO-niveau, 5+ jaar PO, multidisciplinair team aansturen.
+**Kern**: Product Owner voor Mijn Gezondheidsoverzicht (EHDS-wetgeving). Multidisciplinair team aansturen (architect, service designer, BA, jurist). WO-niveau, 5 jaar PO-ervaring digitale diensten. Start 1-1-2027, 6 maanden met verlenging. €110 max.
 
----
-
-### 2.6 Product Owner DMS 202612A029 (RVO)
+### 2.4 Product owner 2026-GV-0605
 
 | Item | Details |
 |------|---------|
-| **Organisatie** | RVO (Rijksdienst voor Ondernemend Nederland) |
-| **Locatie** | Assen (hybride) |
+| **Organisatie** | Belastingdienst (via Need Staffing) |
+| **Locatie** | Apeldoorn, Gelderland (en remote) |
 | **Uren** | 36 uur per week |
-| **Deadline** | 07-12-2026 16:00 (verlopen) |
-| **ZZP** | Niet vermeld |
-| **Via** | Need Staffing — [opdracht](https://needstaffing.nl/Opdrachten/16082) |
-
-**Kern**: Product Owner voor DMS eDOCS. Backlog beheren/prioriteren, sprintplanning/reviews, kwartaalroadmap, LCM in roadmap, Agile professionalisering (Agile Playbook operationaliseren). 5+ jaar PO, 3+ jaar SAFe/PI Planning, 3+ jaar overheid.
-
----
-
-### 2.7 SAFe Product Owner 25574535 (Defensie)
-
-| Item | Details |
-|------|---------|
-| **Organisatie** | Ministerie van Defensie |
-| **Locatie** | Eibergen (volledig op locatie) |
-| **Uren** | 36 uur per week |
-| **Deadline** | 09-12-2026 15:00 (verlopen) |
-| **ZZP** | Niet vermeld |
-| **Via** | Need Staffing — [opdracht](https://needstaffing.nl/Opdrachten/16089) |
-
-**Kern**: SAFe Product Owner voor meerdere teams (Operationeel ICT, Ontwikkelteam). Cultuurverandering begeleiden, 2 jaar naar volwassen SAFe team. 3+ jaar SAFe, agile, PRINCE2, NFM/NATO ervaring gewenst.
-
----
-
-### 2.8 Product owner 2026-GV-0605 (Belastingdienst)
-
-| Item | Details |
-|------|---------|
-| **Organisatie** | Belastingdienst |
-| **Locatie** | Apeldoorn & Remote |
-| **Uren** | 36 uur per week |
-| **Deadline** | 14-12-2026 13:00 |
+| **Deadline** | 14 december 2026 13:00 |
 | **ZZP** | Nee |
-| **Via** | Need Staffing — [opdracht](https://needstaffing.nl/Opdrachten/16117) |
+| **Via** | Need Staffing — https://needstaffing.nl/Opdrachten/16117 |
 
-**Kern**: Product Owner voor mainframe-ontwikkelstraat modernisering (Endevor → Git/DBB/Wazi Deploy, z/OS Connect). SAFe PO/PM certificering, HBO, grote nieuwe functionaliteiten. ZZP niet toegestaan, CV max 5 pagina's.
+**Kern**: Product Owner mainframe-modernisering (Endevor → Git/DBB/Wazi Deploy, z/OS Connect). SAFe PO/PM certificaat vereist. HBO-niveau. Start 1-2-2027, 11 maanden + verlenging. €100.
 
----
-
-### 2.9 Product Owner Student Journey (Hogeschool Rotterdam)
+### 2.5 SAFe Product Owner 25574535
 
 | Item | Details |
 |------|---------|
-| **Organisatie** | Hogeschool Rotterdam |
-| **Locatie** | Rotterdam (hybride in overleg) |
-| **Uren** | 32 uur per week |
-| **Deadline** | Niet vermeld |
-| **ZZP** | Alleen bureaus/bemiddelaars |
-| **Via** | Hero.eu — [opdracht](https://hero.eu/en/interim-opdrachten/product-owner-student-journey-9c4af167) |
-
-**Kern**: Product Owner Student Journey binnen IDT (in-house IT). Agile transformatie, oplossingen voor studenten studies organiseren.
-
----
-
-### 2.10 Product Owner (RvIHH, Den Haag)
-
-| Item | Details |
-|------|---------|
-| **Organisatie** | Rijksorganisatie voor Informatiehuishouding (RvIHH) |
-| **Locatie** | Den Haag (hybride in overleg) |
+| **Organisatie** | Defensie (via Need Staffing) |
+| **Locatie** | Eibergen, Gelderland (volledig op locatie) |
 | **Uren** | 36 uur per week |
-| **Deadline** | Niet vermeld |
-| **ZZP** | Alleen bureaus/bemiddelaars |
-| **Via** | Hero.eu — [opdracht](https://hero.eu/en/interim-opdrachten/product-owner-bd8905ec) |
-
-**Kern**: Product Owner voor Digidoc Online. Document management oplossing voor meerdere rijksorganisaties. Veel stakeholders (eindgebruikers, cliënten, stuurgroep, Scrum teams).
-
----
-
-### 2.11 Product Owner Consulaire Applicaties (Den Haag)
-
-| Item | Details |
-|------|---------|
-| **Organisatie** | Niet vermeld (consulaire dienst) |
-| **Locatie** | Den Haag (hybride in overleg) |
-| **Uren** | 36 uur per week |
-| **Deadline** | Niet vermeld |
+| **Deadline** | 9 december 2026 (verlopen) |
 | **ZZP** | Niet vermeld |
-| **Via** | Hero.eu — [opdracht](https://hero.eu/interim-opdrachten) |
+| **Via** | Need Staffing — https://needstaffing.nl/Opdrachten/16089 |
 
-**Kern**: Product Owner voor consulaire applicaties. ICT & Data domein.
+**Kern**: SAFe Product Owner voor meerdere teams (operationeel ICT, ontwikkeling). Cultuurverandering, 24 maanden. Minimaal 3 jaar ervaring. Start 1-4-2027. €90-110.
 
----
-
-### 2.12 Product Owner SAFe (Eibergen)
+### 2.6 Product Owner DMS 202612A029
 
 | Item | Details |
 |------|---------|
-| **Organisatie** | Niet vermeld |
-| **Locatie** | Eibergen (op locatie) |
+| **Organisatie** | RVO (via Need Staffing) |
+| **Locatie** | Assen, Drenthe (hybride) |
 | **Uren** | 36 uur per week |
-| **Deadline** | Niet vermeld |
+| **Deadline** | 7 december 2026 (verlopen) |
 | **ZZP** | Niet vermeld |
-| **Via** | Hero.eu — [opdracht](https://hero.eu/interim-opdrachten) |
+| **Via** | Need Staffing — https://needstaffing.nl/Opdrachten/16082 |
 
-**Kern**: Product Owner SAFe in Project & Programma domein.
+**Kern**: Product Owner Document Management System (eDOCS). SAFe, PSPO I, 5 jaar PO, 3 jaar SAFe, overheidservaring. Start 4-1-2027, 7 maanden met 2x verlenging. €100-105.
 
----
-
-### 2.13 Product Owner Microsoft Power Platform (Rotterdam)
+### 2.7 Product Owner
 
 | Item | Details |
 |------|---------|
-| **Organisatie** | Niet vermeld |
-| **Locatie** | Rotterdam (hybride in overleg) |
+| **Organisatie** | Ministerie van Defensie (via Hero.eu) |
+| **Locatie** | Eibergen, Gelderland (op locatie) |
 | **Uren** | 36 uur per week |
 | **Deadline** | Niet vermeld |
-| **ZZP** | Niet vermeld |
-| **Via** | Hero.eu — [opdracht](https://hero.eu/interim-opdrachten) |
+| **ZZP** | Alleen voor bureaus/bemiddelaars |
+| **Via** | Hero.eu — https://hero.eu/interim-opdrachten/product-owner-bb0390d3 |
 
-**Kern**: Product Owner voor Microsoft Power Platform. Project & Programma domein.
+**Kern**: Product Owner voor meerdere teams (operationeel ICT, ontwikkeling) bij Defensie. Grote organisatie- en cultuurverandering, SAFe. Volwassen werkwijze opbouwen.
 
----
+### 2.8 Product Owner Consulaire Applicaties
+
+| Item | Details |
+|------|---------|
+| **Organisatie** | Ministerie van Buitenlandse Zaken (via Hero.eu) |
+| **Locatie** | Den Haag, Zuid-Holland (hybride) |
+| **Uren** | 36 uur per week |
+| **Deadline** | Niet vermeld |
+| **ZZP** | Alleen voor bureaus/bemiddelaars |
+| **Via** | Hero.eu — https://hero.eu/interim-opdrachten (zoekresultaat) |
+
+**Kern**: Product Owner voor consulaire applicaties. Gepubliceerd 7 december 2026.
+
+### 2.9 Product Owner SAFe
+
+| Item | Details |
+|------|---------|
+| **Organisatie** | Overheid (via Hero.eu) |
+| **Locatie** | Eibergen, Gelderland (op locatie) |
+| **Uren** | 36 uur per week |
+| **Deadline** | Niet vermeld |
+| **ZZP** | Alleen voor bureaus/bemiddelaars |
+| **Via** | Hero.eu — https://hero.eu/interim-opdrachten (zoekresultaat) |
+
+**Kern**: SAFe Product Owner. Gepubliceerd 2 december 2026.
+
+### 2.10 Product Owner Microsoft Power Platform
+
+| Item | Details |
+|------|---------|
+| **Organisatie** | Overheid (via Hero.eu) |
+| **Locatie** | Rotterdam, Zuid-Holland (hybride) |
+| **Uren** | 36 uur per week |
+| **Deadline** | Niet vermeld |
+| **ZZP** | Alleen voor bureaus/bemiddelaars |
+| **Via** | Hero.eu — https://hero.eu/interim-opdrachten (zoekresultaat) |
+
+**Kern**: Product Owner Microsoft Power Platform. Gepubliceerd 30 november 2026.
+
+### 2.11 Product Owner Mijn Gezondheidsoverzicht (Vertage)
+
+| Item | Details |
+|------|---------|
+| **Organisatie** | Ministerie van Volksgezondheid, Welzijn en Sport / iRealisatie (via Vertage) |
+| **Locatie** | Den Haag, Zuid-Holland (hybride) |
+| **Uren** | 24 uur per week |
+| **Deadline** | 17 december 2026 |
+| **ZZP** | Nee (doorleenconstructie niet toegestaan) |
+| **Via** | Vertage — https://partner.vertage.com/inbox/all/397906?searchTerm=product%20owner |
+
+**Kern**: Product Owner voor Mijn Gezondheidsoverzicht (EHDS). Multidisciplinair ontwerpteam aansturen, burgerrechten vertalen naar productontwerp. WO-niveau, 5 jaar PO digitale diensten. Start 14-12-2026, eind 30-6-2027. €110-115.
 
 ## Scrum Master rollen
 
-### 3.1 Sr. Scrum Master (Enexis)
+### 3.1 Scrum Master (Product Owner Support) Data
 
 | Item | Details |
 |------|---------|
-| **Organisatie** | Enexis |
-| **Locatie** | Den Bosch/Weert (50% op kantoor) |
-| **Uren** | 32-40 uur per week |
-| **Deadline** | 14-12-2026 16:00 |
-| **ZZP** | Nee |
-| **Via** | Harvey Nash — [vacature](https://www.harveynash.nl/vacatures/300110-Sr-Scrum-Master---17087) |
-
-**Kern**: Senior Scrum Master HR & Overige Staven. 2-3 teams coachen in SAFe-omgeving, PSM II vereist, 5+ jaar ervaring. LACE waarden toepassen, PI-doelen halen, knelpunten oplossen, collega-SM's coachen. Intake 18-12.
-
----
-
-### 3.2 Scrum Master (Product Owner Support) Data (Belastingdienst)
-
-| Item | Details |
-|------|---------|
-| **Organisatie** | Belastingdienst (BZB-programma) |
-| **Locatie** | Den Haag |
+| **Organisatie** | Belastingdienst / BZB-programma (via Circle8) |
+| **Locatie** | Den Haag, Zuid-Holland |
 | **Uren** | 36 uur per week |
-| **Deadline** | 11-12-2026 (verlopen) |
+| **Deadline** | 11 december 2026 (verlopen) |
 | **ZZP** | Nee (alleen via FixedToday) |
-| **Via** | Circle8 — [opdracht](https://www.circle8.nl/opdracht/scrum-master-(product-owner-support)-data_VNR-87087) |
+| **Via** | Circle8 — https://www.circle8.nl/opdracht/scrum-master-(product-owner-support)-data_VNR-87087 |
 
-**Kern**: Scrum Master met PO-ondersteuning voor data-teams. Requirements vertalen naar user stories, backlog verfijnen, Scrum ceremonies organiseren, PMO-taken, werkwijze verbeteren. WO-niveau, PSM/PSPO, politiek-bestuurlijke sensitiviteit.
+**Kern**: Scrum Master voor 2-3 teams in SAFe-omgeving (BZB-programma). PSM II + SSM vereist. Blueriq-ervaring. WO-niveau, 4 jaar ervaring rijksorganisatie. Deadline was 11-12-2026.
 
----
-
-### 3.3 Scrum Master 202612A101 (RVO)
+### 3.2 Scrum Master
 
 | Item | Details |
 |------|---------|
-| **Organisatie** | RVO (Rijksdienst voor Ondernemend Nederland) |
-| **Locatie** | Den Haag (hybride) |
+| **Organisatie** | RVO (via Circle8) |
+| **Locatie** | Den Haag, Zuid-Holland |
 | **Uren** | 36 uur per week |
-| **Deadline** | 16-12-2026 16:00 |
-| **ZZP** | Niet vermeld |
-| **Via** | Need Staffing — [opdracht](https://needstaffing.nl/Opdrachten/16171) |
+| **Deadline** | 15 december 2026 17:00 |
+| **ZZP** | Nee (alleen via FixedToday) |
+| **Via** | Circle8 — https://www.circle8.nl/opdracht/scrum-master_VNR-87341 |
 
-**Kern**: Scrum Master voor 2-3 teams in SAFe-omgeving (UPEU-domein). Agile volwassenheid verhogen, Blueriq-omgeving. Change Management diploma (academisch), 4+ jaar SM bij rijksoverheid, PSM II, SAFe SSM.
+**Kern**: Scrum Master voor 2-3 teams in SAFe (RVO, UPEU-domein). PSM II + SSM vereist. Blueriq, minimaal 2 teams gelijktijdig begeleiden. Max tarief €109. Hybride, incidentieel reizen.
 
----
-
-### 3.4 Scrum Master Enablement 25708012 (Defensie)
+### 3.3 Senior Scrum Master
 
 | Item | Details |
 |------|---------|
-| **Organisatie** | Ministerie van Defensie (JIVC/ICS/CCoE) |
-| **Locatie** | Utrecht (2 dagen thuis) |
-| **Uren** | 38 uur per week |
-| **Deadline** | 02-12-2026 15:30 (verlopen) |
-| **ZZP** | Niet vermeld |
-| **Via** | Need Staffing — [opdracht](https://needstaffing.nl/Opdrachten/16067) |
-
-**Kern**: Scrum Master voor Cloud Enablement project (Azure/AWS/GCP). Opstartfase: processen/tooling/werkwijzen vormgeven, agile verankeren, engineers coachen. SAFe PM/PO, PSM I, Prince2 Foundation.
-
----
-
-### 3.5 Scrum Master (Product Owner Support) Data 2026-BZB-0609 (Belastingdienst)
-
-| Item | Details |
-|------|---------|
-| **Organisatie** | Belastingdienst (BZB-programma) |
-| **Locatie** | Den Haag / Thuis |
+| **Organisatie** | IND (via Circle8) |
+| **Locatie** | Den Haag, Zuid-Holland |
 | **Uren** | 36 uur per week |
-| **Deadline** | 14-12-2026 13:00 |
+| **Deadline** | 4 december 2026 (verlopen) |
+| **ZZP** | Nee (alleen via FixedToday) |
+| **Via** | Circle8 — https://www.circle8.nl/opdracht/senior-scrum-master_VNR-86925/opdracht/senior-scrum-master_VNR-86925 |
+
+**Kern**: Senior Scrum Master bij IND (Productiehuis). PSM II, 5 jaar ervaring. PI Planning faciliteren, coaching teams + PO, driehoek (manager, PO, SM). Max tarief €109. Deadline was 4-12-2026.
+
+### 3.4 Scrum Master 202612A101
+
+| Item | Details |
+|------|---------|
+| **Organisatie** | RVO / UPEU-domein (via Need Staffing) |
+| **Locatie** | Den Haag, Zuid-Holland (hybride) |
+| **Uren** | 36 uur per week |
+| **Deadline** | 16 december 2026 16:00 |
+| **ZZP** | Niet vermeld |
+| **Via** | Need Staffing — https://needstaffing.nl/Opdrachten/16171 |
+
+**Kern**: Scrum Master voor 2-3 teams in SAFe (RVO). PSM II + SSM, Blueriq, 4 jaar rijksorganisatie, Change Management diploma WO. Start 1-1-2027, 6 maanden (2x verlenging). €100-105.
+
+### 3.5 Scrum Master (Product Owner Support) Data 2026-BZB-0609
+
+| Item | Details |
+|------|---------|
+| **Organisatie** | Belastingdienst / BZB (via Need Staffing) |
+| **Locatie** | Den Haag, Zuid-Holland (thuis) |
+| **Uren** | 36 uur per week |
+| **Deadline** | 14 december 2026 13:00 |
 | **ZZP** | Nee |
-| **Via** | Need Staffing — [opdracht](https://needstaffing.nl/Opdrachten/16120) |
+| **Via** | Need Staffing — https://needstaffing.nl/Opdrachten/16120 |
 
-**Kern**: Scrum Master met PO-ondersteuning voor BZB (MSNP, TTB, MijnHerstel). Requirements→user stories, backlog, ceremonies, PMO, werkwijze verbeteren. WO-niveau, politiek-bestuurlijke sensitiviteit, PSM/PSPO.
+**Kern**: Scrum Master ondersteunt PO bij backlog, ceremonies, user stories, PMO-taken. WO-niveau, PSM/PSPO, politiek-bestuurlijke sensitiviteit. FIN (Belastingdienst). Start 1-1-2027, 12 maanden met verlenging. €100.
 
----
-
-### 3.6 Senior Scrum Master (O&P Rijk, Den Haag)
+### 3.6 Scrum Master Enablement 25708012
 
 | Item | Details |
 |------|---------|
-| **Organisatie** | O&P Rijk |
-| **Locatie** | Den Haag (hybride in overleg) |
-| **Uren** | 24 uur per week |
-| **Deadline** | Niet vermeld |
-| **ZZP** | Alleen bureaus/bemiddelaars |
-| **Via** | Hero.eu — [opdracht](https://hero.eu/en/interim-opdrachten/senior-scrum-master-486ad6f5) |
+| **Organisatie** | Defensie / JIVC / Cloud CoE (via Need Staffing) |
+| **Locatie** | Utrecht, Utrecht (2 dagen thuis) |
+| **Uren** | 38 uur per week |
+| **Deadline** | 2 december 2026 (verlopen) |
+| **ZZP** | Niet vermeld |
+| **Via** | Need Staffing — https://needstaffing.nl/Opdrachten/16067 |
 
-**Kern**: Senior Scrum Master voor Team Talentrijk (IT Business Unit). Complexe IT/HR-keten (centrale werving & selectie). Duurzame teamontwikkeling, meer dan Scrum events facilitateren.
+**Kern**: Scrum Master voor Cloud Enablement project (Azure, AWS, GCP). SAFe PM/PO, PSM I, Prince2 Foundation. Opzetten werkprocessen, agile werkwijzen verankeren. Start 1-2-2027, 10 maanden. €85-95.
 
----
-
-### 3.7 Interim Agile Coach & Scrum Master (Amsterdam)
+### 3.7 Interim Agile Coach & Scrum Master
 
 | Item | Details |
 |------|---------|
-| **Organisatie** | Niet vermeld |
-| **Locatie** | Amsterdam (op locatie) |
+| **Organisatie** | Overheid (via Hero.eu) |
+| **Locatie** | Amsterdam, Noord-Holland (op locatie) |
 | **Uren** | 40 uur per week |
 | **Deadline** | Niet vermeld |
-| **ZZP** | Alleen bureaus/bemiddelaars |
-| **Via** | Hero.eu — [opdracht](https://hero.eu/interim-opdrachten/interim-agile-coach-scrum-master-119dfe52) |
+| **ZZP** | Alleen voor bureaus/bemiddelaars |
+| **Via** | Hero.eu — https://hero.eu/interim-opdrachten/interim-agile-coach-scrum-master-119dfe52 |
 
-**Kern**: Agile Coach & Scrum Master. Ontwikkelteams en Product Managers coachen in Agile/Scrum. Effectieve samenwerking, continue verbetering, eigenaarschap.
+**Kern**: Agile Coach & Scrum Master, teams coachen in Agile/Scrum, Product Managers ondersteunen. Ook vacatures voor Scrum Master in Den Haag en Groningen.
 
----
-
-### 3.8 Scrum Master (Microsoft Power Platform / Dynamics 365, Rotterdam)
+### 3.8 Scrum Master Plus
 
 | Item | Details |
 |------|---------|
-| **Organisatie** | Niet vermeld |
-| **Locatie** | Rotterdam (hybride 50/50) |
-| **Uren** | 24 uur per week |
-| **Deadline** | Niet vermeld |
-| **ZZP** | Alleen bureaus/bemiddelaars |
-| **Via** | Hero.eu — [opdracht](https://hero.eu/interim-opdrachten/scrum-master-77708d4a) |
-
-**Kern**: Scrum Master voor DevOps-teams Microsoft Power Platform & Dynamics 365. Nieuwe samenwerkingsverband met leverancier, transitie naar agile/productgerichte werkwijze.
-
----
-
-### 3.9 Scrum Master (Den Haag)
-
-| Item | Details |
-|------|---------|
-| **Organisatie** | Niet vermeld |
-| **Locatie** | Den Haag (hybride in overleg) |
-| **Uren** | 36 uur per week |
-| **Deadline** | Niet vermeld |
-| **ZZP** | Niet vermeld |
-| **Via** | Hero.eu — [opdracht](https://hero.eu/en/interim-opdrachten) |
-
-**Kern**: Scrum Master in Project & Programma domein.
-
----
-
-### 3.10 Scrum Master (Groningen)
-
-| Item | Details |
-|------|---------|
-| **Organisatie** | Niet vermeld |
-| **Locatie** | Groningen (hybride 50/50) |
-| **Uren** | 36 uur per week |
-| **Deadline** | Niet vermeld |
-| **ZZP** | Niet vermeld |
-| **Via** | Hero.eu — [opdracht](https://hero.eu/en/interim-opdrachten) |
-
-**Kern**: Scrum Master in Project & Programma domein.
-
----
-
-### 3.11 Scrum Master Plus (Amsterdam)
-
-| Item | Details |
-|------|---------|
-| **Organisatie** | Grote vervoersorganisatie (Amsterdam) |
-| **Locatie** | Amsterdam (hybride in overleg) |
+| **Organisatie** | Vervoersorganisatie Amsterdam (via Hero.eu) |
+| **Locatie** | Amsterdam, Noord-Holland (hybride) |
 | **Uren** | 36 uur per week |
 | **Deadline** | Niet vermeld |
 | **ZZP** | Alleen ZZP |
-| **Via** | Hero.eu — [opdracht](https://hero.eu/en/interim-opdrachten/scrum-master-plus-050654d0) |
+| **Via** | Hero.eu — https://hero.eu/interim-opdrachten/scrum-master-plus-050654d0 |
 
-**Kern**: Scrum Master Plus voor Support Techniek. 2-3 agile teams, project- naar product/waardegedreven werken. Nieuwe teams opbouwen, teams volwassener maken, senior sparringpartner voor management. Alleen ZZP.
+**Kern**: Scrum Master Plus voor 2-3 agile teams, omslag van projectmatig naar product-/proces-/waardegedreven werken. Teams opbouwen, volwassenheid vergroten, senior sparringpartner management. Alleen ZZP.
 
----
+### 3.9 Scrum Master (Rotterdam)
+
+| Item | Details |
+|------|---------|
+| **Organisatie** | Overheid (via Hero.eu) |
+| **Locatie** | Rotterdam, Zuid-Holland (hybride 50/50) |
+| **Uren** | 24 uur per week |
+| **Deadline** | Niet vermeld |
+| **ZZP** | Alleen voor bureaus/bemiddelaars |
+| **Via** | Hero.eu — https://hero.eu/interim-opdrachten (zoekresultaat) |
+
+**Kern**: Scrum Master. Gepubliceerd 30 november 2026.
 
 ## Urgente deadlines (binnen 7 dagen)
 
-| Rol | Organisatie | Deadline | Dagen over | Via |
-|-----|-------------|----------|------------|-----|
-| Scrum Master 202612A101 | RVO | 16-12-2026 16:00 | 3 | Need Staffing |
-| Sr. Scrum Master | Enexis | 14-12-2026 16:00 | 1 | Harvey Nash |
-| Senior (Technisch) Test Automation Engineer | Belastingdienst | 14-12-2026 | 1 | Circle8 |
-| Product owner 2026-GV-0605 | Belastingdienst | 14-12-2026 13:00 | 1 | Need Staffing |
-| Scrum Master (PO Support) Data 2026-BZB-0609 | Belastingdienst | 14-12-2026 13:00 | 1 | Need Staffing |
-| Senior (Technisch) Test Automation Engineer 2026-GV-0567 | Belastingdienst | 15-12-2026 16:00 | 2 | Need Staffing |
-| Functioneel Tester ECM / OpenText SIRIS | EZK | 15-12-2026 16:00 | 2 | Need Staffing |
-| Senior Java testautomation engineer IBA | Belastingdienst | 18-12-2026 16:00 | 5 | Need Staffing |
-| Product Owner SRQ213650 | VWS | 17-12-2026 10:00 | 4 | Need Staffing |
-| Productmanager 2026-KI&S-0555 | Belastingdienst | 17-12-2026 16:00 | 4 | Need Staffing |
+### Tester (Politie) — Harvey Nash
+**Deadline: 16 december 2026 09:00** (2 dagen)
+Rotterdam, 36 uur, €90 all-in ex BTW, ZZP: Nee, 12 maanden
+
+### Senior (Technisch) Test Automation Engineer — Circle8
+**Deadline: 14 december 2026 17:00** (vandaag)
+Apeldoorn, 36 uur, schaal 12, ZZP: Nee, start 1-1-2027
+
+### Scrum Master — Circle8
+**Deadline: 15 december 2026 17:00** (morgen)
+Den Haag, 36 uur, schaal 12, ZZP: Nee, start 1-1-2027
+
+### Scrum Master 202612A101 — Need Staffing
+**Deadline: 16 december 2026 16:00** (2 dagen)
+Den Haag/Hybride, 36 uur, €100-105, start 1-1-2027
+
+### Scrum Master (Product Owner Support) Data — Need Staffing
+**Deadline: 14 december 2026 13:00** (vandaag)
+Den Haag/Thuis, 36 uur, €100, ZZP: Nee, start 1-1-2027
+
+### Product owner 2026-GV-0605 — Need Staffing
+**Deadline: 14 december 2026 13:00** (vandaag)
+Apeldoorn/Remote, 36 uur, €100, ZZP: Nee, start 1-2-2027
+
+### Senior (Technisch) Test Automation Engineer — Need Staffing
+**Deadline: 15 december 2026 16:00** (morgen)
+Apeldoorn, 36 uur, €95-100, ZZP: Nee, start 1-1-2027
+
+### Functioneel Tester ECM / OpenText SIRIS — Need Staffing
+**Deadline: 15 december 2026 16:00** (morgen)
+Den Haag/Hybride, 36 uur, €75-82.50, start 4-1-2027
+
+### Test Automation Engineer — Vertage
+**Deadline: 15 december 2026** (morgen)
+Den Haag, 24-36 uur, ZZP: Nee, start 16-1-2027
+
+### Product Owner Mijn Gezondheidsoverzicht — Vertage
+**Deadline: 17 december 2026** (3 dagen)
+Den Haag/Hybride, 24 uur, €110-115, ZZP: Nee, start 14-12-2026
+
+### Product Owner SRQ213650 — Need Staffing
+**Deadline: 17 december 2026 10:00** (3 dagen)
+Den Haag/Thuis, 24 uur, €110 max, ZZP: Ja, start 1-1-2027
 
 ---
 
-*Bron: [github.com/Steavy/Opdrachten-in-de-markt](https://github.com/Steavy/Opdrachten-in-de-markt)*
+*Scan uitgevoerd op 2026-12-14. Alleen rollen die op het moment van scannen live stonden op de 5 portalen zijn opgenomen. Geen archief, geen changelog.*
